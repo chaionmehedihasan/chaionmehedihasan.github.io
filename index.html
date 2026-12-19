@@ -34,7 +34,7 @@ nav a{flex:none;padding:10px 11px;text-decoration:none;font-size:15px;font-weigh
 </style>
 <header>
 <a class="logo" href="#home" aria-label="Home"><b>MHC</b><span>Mehedi Hasan Chaion<small>Graduate researcher</small></span></a>
-<nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#blogs">Blogs</a><a href="#activities">Activities</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#blogs">Blogs</a><a href="#activities">Activities</a><a href="#contact">Contact</a></nav>
 <button id="theme" aria-label="Switch light or dark"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
 </header>
 
@@ -62,7 +62,7 @@ h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112
 <div><h2>From textiles to self-powered electronics</h2>
 <p>I am an integrated M.S.–Ph.D. student in Electronic Engineering at Kwangwoon University in Seoul. At the Advanced Sensor and Energy Research (ASER) Laboratory I electrospin polymer nanofibers and build them into triboelectric devices for energy harvesting and self-powered sensing.</p>
 <p>I trained as a textile engineer in Bangladesh and worked in a knit dyeing factory before moving into research. That background shapes how I look at energy devices: as fibres, fabrics and films that have to bend, breathe and survive on a moving body.</p>
-<p>My interests are nanomaterials, polymer composites, multifunctional polymers, wearable electronics and biomedical applications.</p>
+<p>My interests are nanomaterials, polymer composites, wearable electronics, and physical and biological sensors for health.</p>
 <a class="btn" href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Google Scholar</a><a class="btn" href="#contact">Get in touch</a></div>
 <div class="card"><img src="profile.jpg" width="558" height="558" alt="Mehedi Hasan Chaion speaking into a microphone"><dl><dt>Now</dt><dd>Graduate Research Assistant, ASER Lab</dd><dt>Studying</dt><dd>Integrated M.S.–Ph.D., Electronic Engineering</dd><dt>Before</dt><dd>B.Sc. in Textile Engineering, CGPA 3.67/4.00, 2nd in the department</dd></dl></div></section>
 
@@ -78,13 +78,14 @@ h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112
 
 <style>
 .three{grid-template-columns:repeat(3,minmax(0,1fr))}
-.area svg{width:100%;background:var(--bg2);border-radius:10px;margin-bottom:20px}.area p{color:var(--mut);margin-top:8px}
+.area svg{width:100%;background:var(--bg2);border-radius:10px;margin-bottom:20px}.area p{color:var(--mut);margin-top:8px}.four{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:960px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.four{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.three{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="areas" class="band"><h2>Research areas</h2><p class="lead">Small movements are everywhere. My field is about catching them and putting them to work.</p>
-<div class="grid three">
+<section id="areas" class="band"><h2>Research areas</h2><p class="lead">I work where soft materials, energy and sensing meet.</p>
+<div class="grid four">
 <article class="area"><svg viewBox="0 0 320 210" aria-hidden="true"><g transform="translate(160 0)"><path d="M0 128 110 160 0 192-110 160z" fill="var(--mut)"/><path d="M0 114 110 146 0 178-110 146z" fill="var(--ink)"/><path d="M0 48 110 80 0 112-110 80z" fill="var(--hot)"/><path d="M0 32 110 64 0 96-110 64z" fill="var(--mut)"/><path d="M-110 64v16L0 112V96zM110 64v16L0 112V96z" fill="#000" opacity=".28"/></g><path d="M270 64h24v96h-24" fill="none" stroke="var(--ink)" stroke-width="3"/><circle cx="294" cy="112" r="11" fill="var(--bg2)" stroke="var(--ink)" stroke-width="3"/></svg><h3>Triboelectric nanogenerators</h3><p>Devices that produce electricity when two different materials touch and separate.</p></article>
-<article class="area"><svg viewBox="0 0 320 210" aria-hidden="true"><path d="M0 70C90 58 220 62 320 44V150C220 160 90 148 0 158z" fill="var(--line)"/><path d="M128 62c34-1 60-2 84-5 14 30 14 66 0 97-24 1-52 1-84-1-12-30-12-62 0-91z" fill="var(--ink)"/><rect x="140" y="80" width="64" height="54" rx="8" fill="var(--bg)"/><path d="M146 108h12l7-16 10 30 8-20 5 6h10" fill="none" stroke="var(--hot)" stroke-width="3.5" stroke-linejoin="round"/></svg><h3>Self-powered flexible sensors</h3><p>Soft sensors whose own output is the signal, so the sensing element needs no battery.</p></article>
+<article class="area"><svg viewBox="0 0 320 210" aria-hidden="true"><path d="M0 70C90 58 220 62 320 44V150C220 160 90 148 0 158z" fill="var(--line)"/><path d="M128 62c34-1 60-2 84-5 14 30 14 66 0 97-24 1-52 1-84-1-12-30-12-62 0-91z" fill="var(--ink)"/><rect x="140" y="80" width="64" height="54" rx="8" fill="var(--bg)"/><path d="M146 108h12l7-16 10 30 8-20 5 6h10" fill="none" stroke="var(--hot)" stroke-width="3.5" stroke-linejoin="round"/></svg><h3>Physical sensors</h3><p>Soft sensors that turn pressure and movement into a signal, including self-powered ones that need no battery.</p></article>
+<article class="area"><svg viewBox="0 0 320 210" aria-hidden="true"><rect x="92" y="18" width="136" height="214" rx="10" fill="var(--ink)"/><path d="M124 210v-60a52 52 0 0 1-8-52a44 44 0 0 1 62-40" fill="none" stroke="var(--mut)" stroke-width="11" stroke-linejoin="round"/><path d="M196 210v-60a52 52 0 0 0 8-52" fill="none" stroke="var(--mut)" stroke-width="11"/><path d="M160 210v-90" stroke="var(--bg)" stroke-width="11"/><circle cx="160" cy="98" r="25" fill="var(--bg)"/><path d="M160 46c17 24 27 38 27 53a27 27 0 0 1-54 0c0-15 10-29 27-53z" fill="var(--hot)" opacity=".88"/></svg><h3>Biosensors</h3><p>Electrodes that detect a chemical or biological target and report it as an electrical signal.</p></article>
 <article class="area"><svg id="weave" viewBox="0 0 320 210" aria-hidden="true"></svg><h3>Textile electronics</h3><p>Bringing fibres, yarns and fabrics into electronic devices that people can comfortably wear.</p></article>
 </div></section>
 
@@ -102,12 +103,15 @@ h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112
 #research h3{margin-top:44px}@media(max-width:700px){.pubs li{grid-template-columns:minmax(0,1fr)}.pubs .n{text-align:left}.pubs .n b{display:inline;font-size:20px;margin-right:5px}}</style>
 <section id="research" class="band"><h2>Publications</h2><div id="pubs"></div></section>
 
-<style>.lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);margin-top:40px;align-items:center}.lab img{width:100%;height:auto;border-radius:10px;display:block}.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}.sk div{border-top:3px solid var(--ink);padding-top:14px}.sk p{color:var(--mut);margin-top:8px}@media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){.sk{grid-template-columns:minmax(0,1fr)}}</style>
-<section id="skills" class="band alt"><h2>In the lab</h2><div class="lab"><img src="machine.jpg" width="1056" height="792" alt="Electrospinning cabinet with glass doors and a high voltage warning sign"><div class="sk">
-<div><h3>Make</h3><p>Electrospinning of PEO, PVDF-HFP and nylon 6; synthesis of MXene, MOF and COF; hydrogels; thin films; laser-induced graphene; 3D printing</p></div>
-<div><h3>Characterize</h3><p>SEM, TEM, EDS, FTIR and XRD</p></div>
-<div><h3>Test</h3><p>Oscilloscope, linear motor and force gauge measurements of device output</p></div>
-<div><h3>Software</h3><p>OriginPro, AutoCAD, Microsoft Office, Mendeley and Zotero</p></div></div></div></section>
+<style>.lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);margin-top:40px;align-items:start}.lab img{width:100%;height:auto;border-radius:10px;display:block}.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}.sk div{border-top:3px solid var(--ink);padding-top:14px}.sk p{color:var(--mut);margin-top:8px}@media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){.sk{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="skills" class="band alt"><h2>Skills</h2><p class="lead">From making a material, to building the sensor, to reading its signal.</p><div class="lab"><img src="machine.jpg" width="1056" height="792" alt="Electrospinning cabinet with glass doors and a high voltage warning sign"><div class="sk"><div><h3>Materials</h3><p>Synthesis of MXene, MOF and COF; hydrogels; polymer composites; textile coatings</p></div>
+<div><h3>Fabrication</h3><p>Electrospinning of PEO, PVDF-HFP and nylon 6; spin coating; thin films; laser-induced graphene; 3D printing</p></div>
+<div><h3>Physical sensors</h3><p>Fabric pressure sensor; triboelectric self-powered sensors; linear motor, force gauge, stretch, wash and humidity tests</p></div>
+<div><h3>Biosensors</h3><p>Electrode preparation, electrochemical testing and target detection</p></div>
+<div><h3>Characterization</h3><p>SEM, TEM, EDS, FTIR, XRD and contact angle; oscilloscope, electrometer and LCR measurements</p></div>
+<div><h3>Electronics</h3><p>PCB design in KiCad; IoT and Arduino prototyping</p></div>
+<div><h3>Simulation and computing</h3><p>COMSOL, Materials Studio, GaussView, and Python and AI tools</p></div>
+<div><h3>Design and data</h3><p>OriginPro, AutoCAD, Blender, Microsoft Office, Mendeley and Zotero</p></div></div></div></div></section>
 
 <style>
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}.steps svg{width:100%;background:var(--bg2);border-radius:10px;margin-bottom:14px}.steps p{color:var(--mut);margin-top:6px;font-size:16px}
