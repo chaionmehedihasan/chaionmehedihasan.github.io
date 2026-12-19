@@ -1,426 +1,212 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mehedi Hasan Chaion | Nanofibers, Energy Materials, and Sensors</title>
-  <meta name="description" content="Graduate Research Assistant at ASER Lab, Kwangwoon University. Polymer nanofibers, energy materials, composites, and sensors." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --ink: #1c2430;
-      --muted: #5b6573;
-      --line: #e4e8ee;
-      --bg: #f7f5f1;
-      --card: #ffffff;
-      --accent: #0f5c5c;
-      --accent-soft: #e6f2f1;
-      --chip: #eef3f2;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: "IBM Plex Sans", system-ui, sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.55;
-      font-size: 16px;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    header {
-      position: sticky; top: 0; z-index: 20;
-      background: rgba(247,245,241,.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav {
-      max-width: 980px; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 14px 22px; gap: 16px; flex-wrap: wrap;
-    }
-    .brand { font-weight: 700; color: var(--ink); text-decoration: none; }
-    .nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.95rem; }
-    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; }
-    .nav-links a:hover { color: var(--accent); }
-    main { max-width: 980px; margin: 0 auto; padding: 36px 22px 80px; }
-    .hero { display: grid; grid-template-columns: 1.4fr .8fr; gap: 36px; align-items: start; }
-    h1 { font-family: "IBM Plex Serif", Georgia, serif; font-size: clamp(1.7rem, 3vw, 2.15rem); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; }
-    .role { margin-top: 8px; color: var(--accent); font-weight: 500; font-size: 0.95rem; }
-    .who { display: flex; gap: 18px; align-items: center; }
-    .portrait { width: 120px; height: auto; border-radius: 2px; border: 1px solid var(--line); flex: none; }
-    .tag { display: inline-block; margin-top: 6px; font-size: 0.72rem; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); background: transparent; border: 1px solid var(--line); padding: 1px 6px; border-radius: 2px; }
-    .work-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-    .work-links a { font-size: 0.85rem; font-weight: 600; }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-    .chip { background: transparent; border: 1px solid var(--line); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.02em; padding: 3px 8px; border-radius: 2px; }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: 2px; padding: 16px 18px; }
-    .side h3, .label { font-size: 0.78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-    .side li { list-style: none; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
-    .side li:last-child { border-bottom: 0; }
-    section { margin-top: 48px; }
-    h2 {
-      font-family: "IBM Plex Serif", Georgia, serif;
-      font-size: 1.35rem; font-weight: 600; letter-spacing: -0.01em;
-      display: inline-block; border-bottom: 1px solid var(--accent); padding-bottom: 4px; margin-bottom: 14px;
-    }
-    .intro { color: var(--muted); max-width: 70ch; margin-bottom: 16px; }
-    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    .card h3 { font-size: 1.02rem; margin-bottom: 6px; }
-    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
-    .card ul { padding-left: 18px; }
-    .year { margin: 22px 0 2px; font-family: "IBM Plex Sans", sans-serif; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
-    .pub { padding: 14px 0; border-bottom: 1px solid var(--line); }
-    .pub a.title { font-weight: 600; color: var(--ink); display: block; text-decoration: none; }
-    .pub a.title:hover { text-decoration: underline; }
-    .meta { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
-    .tag { display: inline-block; margin-top: 6px; font-size: 0.75rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 999px; }
-    .timeline { list-style: none; }
-    .timeline li { position: relative; padding: 0 0 22px 20px; border-left: 2px solid var(--line); }
-    .timeline li:last-child { padding-bottom: 0; }
-    .timeline li::before { content: ""; position: absolute; left: -6px; top: 7px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
-    #timeline { list-style: none; border-top: 1px solid var(--line); }
-    #timeline li { display: flex; align-items: baseline; gap: 12px; white-space: nowrap; border-left: 0; padding: 7px 0; margin: 0; border-bottom: 1px solid var(--line); background: transparent; }
-    #timeline li::before { display: none; }
-    .role-when { flex: none; width: 158px; font-size: 0.75rem; letter-spacing: 0.04em; color: var(--muted); font-weight: 500; }
-    .role-body { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-    .role-body strong { font-family: "IBM Plex Serif", Georgia, serif; font-size: 1rem; font-weight: 600; }
-    .role-place { color: var(--muted); font-weight: 400; font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 0.92rem; }
-    .role-duty { display: inline; margin-left: 8px; font-size: 0.92rem; color: var(--muted); }
-    #timeline .more-toggle { margin: 0 0 0 8px; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; min-height: 0; }
-    #position-form.composer { display: flex; flex-wrap: nowrap; gap: 8px; align-items: end; }
-    #position-form.composer[hidden] { display: none; }
-    #position-form label { flex: 1; margin-top: 0; min-width: 0; }
-    #position-form #duty-fields { flex: 1.4; }
-    #position-form button[type="submit"] { margin-top: 0; flex: none; }
-    .lede { margin-top: 14px; color: var(--muted); max-width: 62ch; }
-    #position-form { margin: 16px 0 22px; }
-    #position-form #more-fields { background: transparent; color: var(--accent); border: 0; padding: 0; margin-top: 12px; }
-    .nav-signin, .composer button, #signout-button, #position-form button {
-      min-height: 36px; border: 1px solid var(--accent); border-radius: 2px; background: var(--accent); color: #fff;
-      font-family: "IBM Plex Sans", system-ui, sans-serif; font-weight: 500; font-size: 0.88rem; padding: 0 12px; cursor: pointer;
-    }
-    #signout-button, .text-button { background: transparent; color: var(--accent); padding: 0; min-height: 40px; border: 0; }
-    .composer label, #position-form label { display: block; font-weight: 500; font-size: 0.82rem; margin-top: 12px; letter-spacing: 0.02em; }
-    .composer input, .composer textarea, #email, #position-form input, #position-form textarea {
-      width: 100%; margin-top: 4px; border: 1px solid var(--line); border-radius: 2px; padding: 8px 10px; font: inherit; background: var(--card);
-    }
-    .error { color: #9b2c2c; font-weight: 500; min-height: 1.4em; }
-    .post { background: var(--card); border: 1px solid var(--line); border-radius: 2px; padding: 14px 16px; margin-top: 12px; }
-    .post img { width: 100%; max-height: 420px; object-fit: contain; border-radius: 2px; background: var(--chip); }
-    .post h3 { margin-top: 10px; font-size: 1rem; font-weight: 600; }
-    .slide { display: block; margin-top: 10px; color: inherit; text-decoration: none; }
-    .slide img { width: 100%; height: 140px; object-fit: contain; background: var(--chip); }
-    .slide strong { display: block; margin-top: 8px; }
-    .project-names li { padding: 4px 0; border-bottom: 1px solid var(--line); }
-    .project-names li:last-child { border-bottom: 0; }
-    .project-names a { font-weight: 600; }
-    @media (max-width: 760px) {
-      .hero, .grid { grid-template-columns: 1fr; }
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="nav">
-      <a class="brand" href="#top">Mehedi Hasan Chaion</a>
-      <nav class="nav-links">
-        <a href="#research">Research</a>
-        <a href="#methods">Skills</a>
-        <a href="#publications">Publications</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mehedi Hasan Chaion</title>
+<meta name="claude:search" content="Personal academic website and portfolio of Mehedi Hasan Chaion, a triboelectric energy harvesting researcher at Kwangwoon University. Dark page with an animated woven nanogenerator, then about, citation numbers, research areas, projects, publications, blog, activities and contact sections.">
+<meta name="description" content="Mehedi Hasan Chaion, integrated M.S.–Ph.D. student in Electronic Engineering at Kwangwoon University, Seoul.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,400..800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0c;--bg2:#151517;--ink:#f5f4f2;--mut:#aaa9a6;--line:#343437;--hot:#ff6b5e}
+:root[data-theme=light]{color-scheme:light;--bg:#fff;--bg2:#f1f1f0;--ink:#111112;--mut:#55555a;--line:#cfcfcd;--hot:#d93a2c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h2{font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:750;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:22px;line-height:1.2}a{color:inherit}svg{display:block;max-width:100%}
+.band{padding:clamp(56px,8vw,104px) max(16px,calc(50vw - 600px))}.alt{background:var(--bg2)}
+.lead{color:var(--mut);max-width:60ch;margin-top:14px}
+.grid{display:grid;gap:24px;margin-top:40px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1px solid currentColor;border-radius:6px;text-decoration:none;font-weight:600}
+.btn:hover{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 
-  <main id="top">
-    <div class="hero">
-      <div>
-        <div class="who">
-          <img class="portrait" src="chaion.jpg" width="148" height="94" alt="Mehedi Hasan Chaion presenting, the photograph on his Google Scholar profile" />
-          <div>
-            <h1>Mehedi Hasan Chaion</h1>
-            <p class="role">Graduate Research Assistant, ASER Lab<br />Department of Electronic Engineering, Kwangwoon University, Seoul</p>
-          </div>
-        </div>
-        <p class="lede">
-          I fabricate polymer nanofibers and functional materials for energy harvesting and sensing. At ASER Lab I independently electrospin PVDF-HFP, PEO, and PA6, control fiber morphology through the process parameters, and build the mats into triboelectric devices. My training in textile engineering helps me take those materials onto fibers, yarns, and fabrics.
-        </p>
-        <div class="chips">
-          <span class="chip">Nanofibers</span>
-          <span class="chip">Electrospinning</span>
-          <span class="chip">Energy materials</span>
-          <span class="chip">Polymer composites</span>
-          <span class="chip">Sensors</span>
-          <span class="chip">TENG</span>
-          <span class="chip">Smart textiles</span>
-        </div>
-        <p class="note" id="scholar-stats"><strong>289</strong> citations · h-index <strong>3</strong> · i10-index <strong>2</strong></p>
-      </div>
-      <aside class="card side">
-        <h3>Now</h3>
-        <ul>
-          <li>Graduate Research Assistant, ASER Lab</li>
-          <li>Electronic Engineering, Kwangwoon University</li>
-          <li>B.Sc. Textile Engineering, JUST (2018–2023), CGPA 3.67/4.00</li>
-          <li><a href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Google Scholar</a></li>
-        </ul>
-      </aside>
-    </div>
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
 
-    <p class="note" id="signin-status" hidden>Signed in. <button type="button" id="signout-button">Sign out</button></p>
+<style>
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:20px;height:64px;padding:0 max(16px,calc(50vw - 600px));background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{display:flex;gap:10px;align-items:center;text-decoration:none;line-height:1.15;font-weight:700;flex:none}
+.logo b{background:var(--ink);color:var(--bg);padding:5px 8px;font-weight:800}.logo small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 11px;text-decoration:none;font-size:15px;font-weight:550;color:var(--mut)}nav a:hover,nav a.on{color:var(--ink)}
+#theme{flex:none;width:44px;height:44px;background:none;border:0;color:inherit;cursor:pointer;display:grid;place-items:center}
+@media(max-width:860px){.logo span{display:none}header{gap:8px}nav{margin-left:0;flex:1}}
+</style>
+<header>
+<a class="logo" href="#home" aria-label="Home"><b>MHC</b><span>Mehedi Hasan Chaion<small>Graduate researcher</small></span></a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#blogs">Blogs</a><a href="#activities">Activities</a><a href="#contact">Contact</a></nav>
+<button id="theme" aria-label="Switch light or dark"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+</header>
 
-    <section id="research">
-      <h2>Research</h2>
-      <p class="intro">
-        My research is in polymer nanofibers, energy materials, composites, and sensors. I take a material from fabrication through mechanical testing to a measured electrical output, and I am looking for a funded graduate opportunity in this area.
-      </p>
-      <div class="grid">
-        <article class="card" id="current-research">
-          <h3>Current research</h3>
-          <p id="project-count" class="note">0 projects running</p>
-          <ul id="project-names" class="project-names"></ul>
-        </article>
-        <article class="card" id="previous-research">
-          <h3>Previous research</h3>
-          <p id="previous-count" class="note">0 previous projects</p>
-          <a class="slide" id="previous-slide" href="previous.html">
-            <img id="previous-image" alt="" hidden />
-            <strong id="previous-title">No previous project yet</strong>
-          </a>
-          <p class="note"><a href="previous.html">All projects</a></p>
-        </article>
-      </div>
-    </section>
+<style>
+#home{position:relative;height:clamp(620px,calc(100vh - 64px),860px);overflow:hidden;text-align:center;padding:clamp(40px,8vh,84px) 16px 0}
+#home canvas{position:absolute;inset:0;width:100%;height:100%}
+#home>div{position:relative}
+h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112%;letter-spacing:-.025em;text-wrap:balance}
+#home p{font-size:clamp(17px,2vw,20px);max-width:38em;margin:18px auto 0;color:var(--mut);text-wrap:balance}
+#home p.role{font-size:clamp(20px,2.6vw,26px);color:var(--ink)}
+</style>
+<main>
+<section id="home"><canvas id="cv" role="img" aria-label="Animation: two woven layers touch and separate, and each movement produces a pulse of current"></canvas>
+<div><h1>Mehedi Hasan Chaion</h1><p class="role">Graduate Research Assistant, ASER Lab, Kwangwoon University</p>
+<p>I make polymer nanofibers into soft devices that turn touch and movement into electricity.</p></div></section>
 
-    <section id="methods">
-      <h2>Experimental skills</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Nanomaterial synthesis</h3>
-          <p>COF, MOF, and MXene synthesis for polymer and textile composites.</p>
-        </article>
-        <article class="card">
-          <h3>Fabrication</h3>
-          <p>Electrospinning, polymer film preparation, spin coating, hydrogel, thermal processing (oven and vacuum oven), and laser-induced graphene.</p>
-        </article>
-        <article class="card">
-          <h3>Characterization</h3>
-          <p>SEM, FTIR, thickness measurement, and contact-angle measurement.</p>
-        </article>
-        <article class="card">
-          <h3>Electrical properties</h3>
-          <p>Oscilloscope, electrometer, transferred charge and current, and LCR.</p>
-        </article>
-        <article class="card">
-          <h3>Mechanical properties</h3>
-          <p>Linear motor, force-controlled tapping, force gauge, and wash, stretch, and humidity tests.</p>
-        </article>
-        <article class="card">
-          <h3>Energy and sensing devices</h3>
-          <p>Triboelectric and self-powered sensing devices, from the prepared layer to a measured electrical output.</p>
-        </article>
-      </div>
-    </section>
+<style>
+.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,6vw,88px);align-items:start}
+.about p{margin-top:18px;max-width:62ch}.about .btn{margin:28px 10px 0 0}
+.card{background:var(--bg2);border-radius:10px;padding:26px}.card img{width:112px;height:112px;object-fit:cover;object-position:46% 0;border-radius:50%;display:block}
+.card dl{margin:20px 0 0}.card dt{color:var(--mut);font-size:15px}.card dd{margin:0 0 14px;font-weight:600}.card dd:last-child{margin:0}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="band about">
+<div><h2>From textiles to self-powered electronics</h2>
+<p>I am an integrated M.S.–Ph.D. student in Electronic Engineering at Kwangwoon University in Seoul. At the Advanced Sensor and Energy Research (ASER) Laboratory I electrospin polymer nanofibers and build them into triboelectric devices for energy harvesting and self-powered sensing.</p>
+<p>I trained as a textile engineer in Bangladesh and worked in a knit dyeing factory before moving into research. That background shapes how I look at energy devices: as fibres, fabrics and films that have to bend, breathe and survive on a moving body.</p>
+<p>My interests are nanomaterials, polymer composites, multifunctional polymers, wearable electronics and biomedical applications.</p>
+<a class="btn" href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Google Scholar</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="card"><img src="chaion.jpg" alt="Mehedi Hasan Chaion speaking into a microphone"><dl><dt>Now</dt><dd>Graduate Research Assistant, ASER Lab</dd><dt>Studying</dt><dd>Integrated M.S.–Ph.D., Electronic Engineering</dd><dt>Before</dt><dd>B.Sc. in Textile Engineering, CGPA 3.67/4.00, 2nd in the department</dd></dl></div></section>
 
-    <section id="publications">
-      <h2>Publications</h2>
-      <p class="intro" id="scholar-status">Citation counts from Google Scholar.</p>
-      <div id="paper-list">
-      <div class="pub">
-        <a class="title" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=E513RsEAAAAJ&amp;pagesize=100&amp;citation_for_view=E513RsEAAAAJ:R3hNpaxXUhUC"><strong>Advancements and challenges in natural fiber‐reinforced hybrid composites: a comprehensive review</strong></a>
-        <p class="meta">T Islam, MH Chaion, MA Jalil, AS Rafi, F Mushtari, AK Dhar, S Hossain</p>
-        <p class="meta">SPE polymers 5 (4), 481-506, 2024</p>
-        <p class="meta"><strong>271</strong> citations · Impact factor 6.4</p>
-        <p class="work-links"><a href="https://doi.org/10.1002/pls2.10145">Open the paper</a></p>
-      </div>
-      <div class="pub">
-        <a class="title" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=E513RsEAAAAJ&amp;pagesize=100&amp;citation_for_view=E513RsEAAAAJ:_Qo2XoVZTnwC"><strong>A multi-functional coating on cotton fabric to incorporate electro-conductive, anti-bacterial, and flame-retardant properties</strong></a>
-        <p class="meta">AS Rafi, MH Chaion, T Chakrovarty, MT Islam, CK Kundu</p>
-        <p class="meta">Heliyon 10 (17), 2024</p>
-        <p class="meta"><strong>13</strong> citations</p>
-        <p class="work-links"><a href="https://doi.org/10.1016/j.heliyon.2024.e37120">Open the paper</a></p>
-      </div>
-      <div class="pub">
-        <a class="title" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=E513RsEAAAAJ&amp;pagesize=100&amp;citation_for_view=E513RsEAAAAJ:AvfA0Oy_GE0C"><strong>Silver nanoparticle based polymer composites: synthesis, fabrication and biomedical applications</strong></a>
-        <p class="meta">MH Chaion, M Rabbani, AS Rafi, MA Jalil, CK Kundu</p>
-        <p class="meta">Inorganic Chemistry Communications, 115584, 2025</p>
-        <p class="meta"><strong>5</strong> citations · Impact factor 5.9</p>
-        <p class="work-links"><a href="https://doi.org/10.1016/j.inoche.2025.115584">Open the paper</a></p>
-      </div>
-      <div class="pub">
-        <a class="title" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=E513RsEAAAAJ&amp;pagesize=100&amp;citation_for_view=E513RsEAAAAJ:LO7wyVUgiFcC"><strong>Recent Advances in Nanocomposite Hydrogel Sensors for Healthcare Applications: Fabrication Techniques, Multifunctionality and Challenges</strong></a>
-        <p class="meta">Md M. Hossain, Tarikul Islam, Mehedi H. Chaion, Mahbubay Rabbani, Md. A. Islam, Mukitur Rhaman, Abu S. Rafi, Md. A. Shahid, Subrata C. Das</p>
-        <p class="meta">Nanomaterials 16 (19), 1211, 2026</p>
-        <p class="meta">Impact factor 4.8</p>
-        <p class="work-links"><a href="https://doi.org/10.3390/nano16191211">Open the paper</a></p>
-      </div>
-      <div class="pub">
-        <a class="title" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=E513RsEAAAAJ&amp;pagesize=100&amp;citation_for_view=E513RsEAAAAJ:Z5m8FVwuT1cC"><strong>Bio-Manufacturing and Processing of Textiles for Sustainability</strong></a>
-        <p class="meta">CK Kundu, MH Chaion, B Fei</p>
-        <p class="meta">Advances in Textile Materials and Processing Techniques for Sustainability …, 2025</p>
-        <p class="meta">Book chapter</p>
-      </div>
-      </div>
-      <p class="note">Full record: <a href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Google Scholar</a></p>
-    </section>
+<style>
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px}
+.nums div{border-top:3px solid var(--ink);padding-top:14px}.nums b{display:block;font-size:clamp(40px,6vw,68px);line-height:1;font-weight:800}
+.nums span{display:block;margin-top:8px}.note{color:var(--mut);font-size:15px;margin-top:24px}
+@media(max-width:700px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band alt"><h2>Research impact</h2>
+<div class="nums"><div><b id="cit">301</b><span>Citations</span></div><div><b id="hix">3</b><span>h-index</span></div><div><b>6</b><span>Journal papers and book chapters</span></div><div><b>2+</b><span>Years in research</span></div></div>
+<p class="note">Citations and h-index from Google Scholar, checked <span id="chk" style="display:inline">13 December 2026</span>.</p></section>
 
-    <section id="experience">
-      <h2>Education and experience</h2>
-      <ul class="timeline" id="timeline">
-        <li data-fixed="aser">
-          <div class="role-when">March 2026 — Present</div>
-          <div class="role-body">
-            <strong>Graduate Research Assistant</strong>
-            <span class="role-place"> · ASER Lab, Department of Electronic Engineering, Kwangwoon University, Seoul</span>
-            <button type="button" class="more-toggle text-button">More</button>
-            <p class="role-duty" hidden>Independently electrospin PVDF-HFP, PEO, and PA6, control fiber morphology, and fabricate triboelectric devices for self-powered sensing.</p>
-          </div>
-        </li>
-        <li data-fixed="oxfam">
-          <div class="role-when">2024</div>
-          <div class="role-body">
-            <strong>JUST Energy Transition Champion Fellow</strong>
-            <span class="role-place"> · Oxfam in Bangladesh, Dhaka</span>
-            <button type="button" class="more-toggle text-button">More</button>
-            <p class="role-duty" hidden>Research fellowship on energy transition.</p>
-          </div>
-        </li>
-        <li data-fixed="alliance">
-          <div class="role-when">2023</div>
-          <div class="role-body">
-            <strong>Executive, Alliance Knit Composite</strong>
-            <span class="role-place"> · Dhaka</span>
-            <button type="button" class="more-toggle text-button">More</button>
-            <p class="role-duty" hidden>Industrial role in dyeing at a knit composite mill.</p>
-          </div>
-        </li>
-        <li data-fixed="bsc">
-          <div class="role-when">2018 — 2023</div>
-          <div class="role-body">
-            <strong>B.Sc. Textile Engineering, CGPA 3.67/4.00</strong>
-            <span class="role-place"> · Jashore University of Science and Technology</span>
-            <button type="button" class="more-toggle text-button">More</button>
-            <p class="role-duty" hidden>Graduated 2nd in the department (161 credits). Research on multifunctional textile coatings and polymer composites.</p>
-          </div>
-        </li>
-      </ul>
-      <form id="position-form" class="card composer" hidden>
-        <label>Position <input name="title" placeholder="New position" /></label>
-        <label>Start date <input name="start" placeholder="Year" /></label>
-        <label>End date <input name="end" placeholder="Year or Present" /></label>
-        <label>Location <input name="location" placeholder="City" /></label>
-        <button type="button" id="more-fields">More</button>
-        <div id="duty-fields" hidden>
-          <label>Responsibilities <input name="duties" placeholder="One line" /></label>
-        </div>
-        <p class="error"></p>
-        <button type="submit">Add</button>
-      </form>
-    </section>
+<style>
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.area svg{width:100%;background:var(--bg2);border-radius:10px;margin-bottom:20px}.area p{color:var(--mut);margin-top:8px}
+@media(max-width:700px){.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="areas" class="band"><h2>Research areas</h2><p class="lead">Small movements are everywhere. My field is about catching them and putting them to work.</p>
+<div class="grid three">
+<article class="area"><svg viewBox="0 0 320 210" aria-hidden="true"><g transform="translate(160 0)"><path d="M0 128 110 160 0 192-110 160z" fill="var(--mut)"/><path d="M0 114 110 146 0 178-110 146z" fill="var(--ink)"/><path d="M0 48 110 80 0 112-110 80z" fill="var(--hot)"/><path d="M0 32 110 64 0 96-110 64z" fill="var(--mut)"/><path d="M-110 64v16L0 112V96zM110 64v16L0 112V96z" fill="#000" opacity=".28"/></g><path d="M270 64h24v96h-24" fill="none" stroke="var(--ink)" stroke-width="3"/><circle cx="294" cy="112" r="11" fill="var(--bg2)" stroke="var(--ink)" stroke-width="3"/></svg><h3>Triboelectric nanogenerators</h3><p>Devices that produce electricity when two different materials touch and separate.</p></article>
+<article class="area"><svg viewBox="0 0 320 210" aria-hidden="true"><path d="M0 70C90 58 220 62 320 44V150C220 160 90 148 0 158z" fill="var(--line)"/><path d="M128 62c34-1 60-2 84-5 14 30 14 66 0 97-24 1-52 1-84-1-12-30-12-62 0-91z" fill="var(--ink)"/><rect x="140" y="80" width="64" height="54" rx="8" fill="var(--bg)"/><path d="M146 108h12l7-16 10 30 8-20 5 6h10" fill="none" stroke="var(--hot)" stroke-width="3.5" stroke-linejoin="round"/></svg><h3>Self-powered flexible sensors</h3><p>Soft sensors whose own output is the signal, so the sensing element needs no battery.</p></article>
+<article class="area"><svg id="weave" viewBox="0 0 320 210" aria-hidden="true"></svg><h3>Textile electronics</h3><p>Bringing fibres, yarns and fabrics into electronic devices that people can comfortably wear.</p></article>
+</div></section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <div class="card">
-        <p>Kwangwoon University · ASER Lab · Room 607, Research Building</p>
-        <p class="note"><a href="mailto:chaionjust@gmail.com">chaionjust@gmail.com</a></p>
-        <p class="note">
-          <a href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Google Scholar</a>
-        </p>
-      </div>
-    </section>
-  </main>
-  <script>
-    function text(value) {
-      return String(value == null ? "" : value);
-    }
-    function publishedLink(paper) {
-      const title = text(paper.title).toLowerCase();
-      if (title.indexOf("natural fiber") !== -1) return "https://doi.org/10.1002/pls2.10145";
-      if (title.indexOf("coating") !== -1) return "https://doi.org/10.1016/j.heliyon.2024.e37120";
-      if (title.indexOf("silver") !== -1) return "https://doi.org/10.1016/j.inoche.2025.115584";
-      if (title.indexOf("hydrogel") !== -1) return "https://doi.org/10.3390/nano16191211";
-      return "";
-    }
-    function cleanPaper(paper) {
-      const title = text(paper.title).toLowerCase();
-      if (title.indexOf("hydrogel") !== -1) {
-        paper.authors = "Md M. Hossain, Tarikul Islam, Mehedi H. Chaion, Mahbubay Rabbani, Md. A. Islam, Mukitur Rhaman, Abu S. Rafi, Md. A. Shahid, Subrata C. Das";
-        paper.venue = "Nanomaterials 16 (19), 1211, 2026";
-      }
-      return paper;
-    }
-    function renderScholar(data) {
-      const checked = new Date(data.checkedAt);
-      const when = checked.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
-      const status = document.getElementById("scholar-status");
-      if (status) status.textContent = "Citation counts from Google Scholar, last checked " + when + ".";
-      const stats = document.getElementById("scholar-stats");
-      if (stats) stats.innerHTML = "<strong>" + data.citations + "</strong> citations · h-index <strong>" + data.hIndex + "</strong> · i10-index <strong>" + data.i10Index + "</strong>";
-      const list = document.getElementById("paper-list");
-      if (!list) return;
-      list.replaceChildren();
-      var groups = {};
-      data.papers.forEach(function (paper) {
-        paper = cleanPaper(paper);
-        var year = text(paper.year);
-        if (!/^\d{4}$/.test(year)) {
-          var found = text(paper.venue).match(/\b(19|20)\d{2}\b/g);
-          year = found ? found[found.length - 1] : "Undated";
-        }
-        if (!groups[year]) groups[year] = [];
-        groups[year].push(paper);
-      });
-      Object.keys(groups).sort(function (a, b) { return Number(b) - Number(a); }).forEach(function (year) {
-        var heading = document.createElement("h3");
-        heading.className = "year";
-        heading.textContent = year;
-        list.appendChild(heading);
-        groups[year].forEach(function (paper) {
-        const wrap = document.createElement("div");
-        wrap.className = "pub";
-        const link = document.createElement("a");
-        link.className = "title";
-        link.href = paper.url;
-        const strong = document.createElement("strong");
-        strong.textContent = text(paper.title);
-        link.appendChild(strong);
-        const authors = document.createElement("p");
-        authors.className = "meta";
-        authors.textContent = text(paper.authors);
-        const venue = document.createElement("p");
-        venue.className = "meta";
-        venue.textContent = text(paper.venue);
-        const bits = [];
-        if (Number(paper.citations) > 0) bits.push(String(paper.citations) + " citations");
-        if (paper.impactFactor) bits.push("Impact factor " + paper.impactFactor);
-        wrap.append(link, authors, venue);
-        if (bits.length) {
-          const counts = document.createElement("p");
-          counts.className = "meta";
-          counts.textContent = bits.join(" · ");
-          wrap.appendChild(counts);
-        }
-        const paperHref = publishedLink(paper);
-        if (paperHref) {
-          const links = document.createElement("p");
-          links.className = "work-links";
-          const open = document.createElement("a");
-          open.href = paperHref;
-          open.textContent = "Open the paper";
-          links.appendChild(open);
-          wrap.appendChild(links);
-        }
-        list.appendChild(wrap);
-        });
-      });
-    }
-    fetch("scholar.json", { cache: "no-store" }).then(function (response) { return response.json(); }).then(renderScholar).catch(function () {});
-  </script>
-  <script src="projects.js"></script>
-  <script src="log.js"></script>
-</body>
-</html>
+<style>.two{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+.proj{background:var(--bg);border-radius:10px;overflow:hidden}.proj svg{width:100%}.proj div{padding:24px}.proj p{color:var(--mut);margin-top:10px}.proj small{display:block;font-size:15px;margin-bottom:6px}.proj a{display:inline-block;margin-top:14px;font-weight:600}</style>
+<section id="projects" class="band alt"><h2>Featured projects</h2>
+<div class="grid two">
+<article class="proj"><svg id="fib" viewBox="0 0 560 250" aria-hidden="true"></svg><div><small>Ongoing, ASER Lab</small><h3>Nanofiber triboelectric nanogenerators</h3><p>Nanomaterial-based nanofiber devices for energy harvesting and self-powered sensing in biomedical applications. I control the fibre shape through the electrospinning settings, then build the mats into working devices.</p></div></article>
+<article class="proj"><svg id="coat" viewBox="0 0 560 250" aria-hidden="true"></svg><div><small>Published 2024, JUST</small><h3>Multifunctional coating on cotton</h3><p>One coating that makes ordinary cotton fabric electrically conductive, antibacterial and flame retardant at the same time.</p><a href="https://doi.org/10.1016/j.heliyon.2024.e37120">Read the paper in Heliyon</a></div></article>
+</div></section>
+
+<style>.pubs{list-style:none;padding:0;margin:14px 0 0}.pubs li{display:grid;grid-template-columns:72px minmax(0,1fr) 130px;gap:8px 24px;padding:22px 0;border-top:1px solid var(--line)}
+.pubs a{font-weight:650;font-size:19px;line-height:1.3;text-decoration-thickness:1px;text-underline-offset:4px}.pubs p{color:var(--mut);font-size:16px;margin-top:6px}.pubs b{color:var(--ink)}.pubs .n{text-align:right;color:var(--mut);font-size:15px}.pubs .n b{display:block;font-size:30px;line-height:1.1;color:var(--hot)}
+#research h3{margin-top:44px}@media(max-width:700px){.pubs li{grid-template-columns:minmax(0,1fr)}.pubs .n{text-align:left}.pubs .n b{display:inline;font-size:20px;margin-right:5px}}</style>
+<section id="research" class="band"><h2>Publications</h2><div id="pubs"></div></section>
+
+<style>.sk{grid-template-columns:repeat(4,minmax(0,1fr))}.sk div{border-top:3px solid var(--ink);padding-top:14px}.sk p{color:var(--mut);margin-top:8px}@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.sk{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="skills" class="band alt"><h2>In the lab</h2><div class="grid sk">
+<div><h3>Make</h3><p>Electrospinning of PEO, PVDF-HFP and nylon 6; synthesis of MXene, MOF and COF; hydrogels; thin films; laser-induced graphene; 3D printing</p></div>
+<div><h3>Characterize</h3><p>SEM, TEM, EDS, FTIR and XRD</p></div>
+<div><h3>Test</h3><p>Oscilloscope, linear motor and force gauge measurements of device output</p></div>
+<div><h3>Software</h3><p>OriginPro, AutoCAD, Microsoft Office, Mendeley and Zotero</p></div></div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}.steps svg{width:100%;background:var(--bg2);border-radius:10px;margin-bottom:14px}.steps p{color:var(--mut);margin-top:6px;font-size:16px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="blogs" class="band"><h2>How touch becomes electricity</h2>
+<p class="lead">A short guide to the contact-separation nanogenerator, the simplest kind to picture. One press and release gives two pulses of current, in opposite directions.</p>
+<div class="steps" id="steps"></div></section>
+
+<style>.act{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);margin-top:40px}.act ul{list-style:none;margin:14px 0 0;padding:0}.act li{padding:16px 0;border-top:1px solid var(--line)}.act li b{display:block}.act li span{color:var(--mut)}@media(max-width:700px){.act{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="activities" class="band alt"><h2>Experience and activities</h2><div class="act">
+<div><h3>Experience</h3><ul>
+<li><b>Graduate Research Assistant, ASER Lab, Kwangwoon University</b><span>March 2026 to now, Seoul</span></li>
+<li><b>Research Assistant, Jashore University of Science and Technology</b><span>November 2024 to February 2026, Bangladesh</span></li>
+<li><b>JUST Energy Transition Research Fellow, Oxfam in Bangladesh</b><span>May to October 2024</span></li>
+<li><b>Dyeing Executive, Alliance Knit Composite Ltd</b><span>May 2023 to April 2024, after an internship there in 2022</span></li>
+<li><b>B.Sc. in Textile Engineering, Jashore University of Science and Technology</b><span>2018 to 2023</span></li></ul></div>
+<div><h3>Awards and service</h3><ul>
+<li><b>Top-cited author, SPE Polymers (Wiley)</b><span>Co-author of the journal’s most cited paper, the 2024 review of hybrid composites</span></li>
+<li><b>JUST Transition Champions Fellowship, Oxfam in Bangladesh</b><span>Climate justice, green energy and gender equality in the garment sector</span></li>
+<li><b>Peer reviewer, International Journal of Biological Macromolecules (Elsevier)</b><span>2 manuscripts reviewed</span></li>
+<li><b>Joint Secretary, JUST Textile Club</b><span>Elected with 63% of the student vote, September 2022 to May 2023</span></li>
+<li><b>Transparency International Bangladesh Award</b><span>For top SSC results in Jhenaidah District, 2015</span></li></ul></div></div></section>
+
+<style>
+#contact{background:var(--hot);color:#111}#contact .about{align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#contact dl{margin:0}#contact dt{font-size:15px}#contact dd{margin:0 0 18px;font-size:20px;font-weight:650;overflow-wrap:anywhere}
+[data-theme=light] #contact{color:#fff}
+#contact .about p{margin-top:14px}
+footer{padding:28px max(16px,calc(50vw - 600px));display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:var(--mut);font-size:15px}
+@media(max-width:700px){#contact .about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="band"><div class="about"><div><h2>Let’s talk about research</h2><p>I am happy to hear about collaborations, questions on energy harvesting, and ideas that connect textiles with electronics.</p></div>
+<dl><dt>Email</dt><dd><a href="mailto:chaionjust@gmail.com">chaionjust@gmail.com</a></dd><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/chaion">linkedin.com/in/chaion</a></dd><dt>Google Scholar</dt><dd><a href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Mehedi Hasan Chaion</a></dd><dt>Location</dt><dd>ASER Lab, Room 607, Research Building, Kwangwoon University, Seoul, Republic of Korea</dd></dl></div></section>
+</main>
+<footer><span>© 2026 Mehedi Hasan Chaion</span><a href="#home">Back to top</a></footer>
+
+<script>{
+const $=i=>document.getElementById(i),root=document.documentElement;
+try{const s=localStorage.getItem('mhc-theme');if(s)root.dataset.theme=s}catch{}
+$('theme').onclick=()=>{const t=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=t;try{localStorage.setItem('mhc-theme',t)}catch{};paint()};
+
+// woven card
+let w='';for(let r=0;r<7;r++)for(let c=0;c<11;c++){const over=(r+c)%2;w+=over?`<rect x="${c*30-4}" y="${r*30+4}" width="28" height="22" rx="3" fill="${r===3?'var(--hot)':'var(--ink)'}"/>`:`<rect x="${c*30-1}" y="${r*30+1}" width="22" height="28" rx="3" fill="var(--mut)"/>`}
+$('weave').innerHTML=w;
+
+// project pictures
+let f='<rect width="560" height="250" fill="var(--bg2)"/>',k=7;const R=()=>(k=k*16807%2147483647)/2147483647;
+for(let i=0;i<64;i++){const a=R()*560,b=R()*560,c=R()*250,d=R()*250,q=i/64,top=R()<.5;f+=`<path d="M${top?a:-10} ${top?-10:c}Q${R()*560} ${R()*250} ${top?b:570} ${top?260:d}" fill="none" stroke="${i%9==8?'var(--hot)':q>.5?'var(--ink)':'var(--mut)'}" stroke-width="${1.5+q*5}" opacity="${.2+q*.8}"/>`}
+$('fib').innerHTML=f;
+let z='<rect width="560" height="250" fill="var(--bg2)"/>';for(let r=0;r<9;r++)for(let c=0;c<19;c++){const o=(r+c)%2,h=c*30>250+r*12;z+=`<rect x="${c*30-(o?4:1)}" y="${r*30+(o?4:1)}" width="${o?28:22}" height="${o?22:28}" rx="4" fill="${h?'var(--hot)':o?'var(--ink)':'var(--mut)'}" ${h&&!o?'opacity=".6"':''}/>`}
+$('coat').innerHTML=z;
+
+// publications
+const P=[['Journal articles',[
+[2026,'Recent Advances in Nanocomposite Hydrogel Sensors for Healthcare Applications: Fabrication Techniques, Multifunctionality and Challenges','Hossain, M. M.; Islam, T.; Chaion, M. H.; Rabbani, M.; Islam, M. A.; Rhaman, M.; Rafi, A. S.; Shahid, M. A.; Das, S. C.','Nanomaterials 16 (19), 1211. Review.','https://doi.org/10.3390/nano16191211',0],
+[2025,'Silver nanoparticle based polymer composites: synthesis, fabrication and biomedical applications','Chaion, M. H.; Rabbani, M.; Rafi, A. S.; Jalil, M. A.; Kundu, C. K.','Inorganic Chemistry Communications 182, 115584. Review, first author.','https://doi.org/10.1016/j.inoche.2025.115584',7],
+[2024,'Advancements and challenges in natural fiber-reinforced hybrid composites: A comprehensive review','Islam, T.; Chaion, M. H.; Jalil, M. A.; Rafi, A. S.; Mushtari, F.; Dhar, A. K.; Hossain, S.','SPE Polymers 5 (4), 481–506. Review.','https://doi.org/10.1002/pls2.10145',280],
+[2024,'A multi-functional coating on cotton fabric to incorporate electro-conductive, anti-bacterial, and flame-retardant properties','Rafi, A. S.; Sheikh, A. A.; Chaion, M. H.; Chakrovarty, T.; Islam, M. T.; Kundu, C. K.','Heliyon 10 (17), e37120. Research article.','https://doi.org/10.1016/j.heliyon.2024.e37120',14]]],
+['Book chapters',[
+[2026,'Carbohydrate functional coatings for textile applications','Kundu, C. K.; Chaion, M. H.; Hu, Y.','Carbohydrate Functional Coatings: Fundamentals and Applications, 477–499. Elsevier.','https://shop.elsevier.com/books/carbohydrate-functional-coatings/kokkarachedu/978-0-443-36787-8',0],
+[2025,'Bio-Manufacturing and Processing of Textiles for Sustainability','Kundu, C. K.; Chaion, M. H.; Fei, B.','Advances in Textile Materials and Processing Techniques for Sustainability, 279–304. Springer Nature.','https://doi.org/10.1007/978-981-95-0469-5_10',0]]],
+['Conference',[[2025,'Hydrogel-Based Coatings for the Fire Protection of Polyamide 6 Textiles','Kundu, C. K.; Chaion, M. H.; Fei, B.; Hu, Y.','6th Asia-Oceania Symposium for Fire Safety Materials Science and Engineering, Beijing, 16–18 October 2025.','',0]]]];
+const key=t=>t.toLowerCase().replace(/[^a-z]/g,'').slice(0,50);
+$('pubs').innerHTML=P.map(([h,l])=>`<h3>${h}</h3><ul class="pubs">${l.map(([y,t,a,v,u,n])=>`<li><span>${y}</span><div>${u?`<a href="${u}">${t}</a>`:`<a>${t}</a>`}<p>${a.replace('Chaion, M. H.','<b>Chaion, M. H.</b>')}</p><p>${v}</p></div><span class="n" data-k="${key(t)}">${n?`<b>${n}</b>citations`:''}</span></li>`).join('')}</ul>`).join('');
+// newest Google Scholar counts, when scholar.json sits beside this page
+fetch('scholar.json').then(r=>r.json()).then(d=>{if(!(+d.citations>0))return;$('cit').textContent=+d.citations;$('hix').textContent=+d.hIndex;$('chk').textContent=new Date(d.checkedAt).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+for(const q of d.papers){const e=document.querySelector(`[data-k="${key(q.title)}"]`);if(e&&+q.citations>0){const b=document.createElement('b');b.textContent=+q.citations;e.replaceChildren(b,+q.citations===1?'citation':'citations')}}}).catch(()=>{});
+
+// four-step guide
+const S=[[0,0,'Touch','The two surfaces meet. One gives up electrons and the other takes them.'],[34,1,'Separate','As the gap opens, electrons flow through the wire to balance the charge.'],[62,0,'Fully apart','The charges are balanced, so the current stops.'],[34,-1,'Press again','The gap closes and the electrons flow back the other way.']];
+$('steps').innerHTML=S.map(([g,d,h,t])=>{const y=94-g/2,b=y+g,m=s=>[0,1,2,3,4].map(i=>`<text x="${44+i*28}" y="${s=='+'?y-3:b+15}" font-size="18" font-weight="700" text-anchor="middle" fill="${s=='+'?'#111':'var(--bg)'}">${s}</text>`).join('');
+return `<article><svg viewBox="0 0 240 190" role="img" aria-label="${h}"><path d="M170 ${y-25}h44V${b+25}H170" fill="none" stroke="var(--mut)" stroke-width="3"/><rect x="24" y="${y-32}" width="152" height="13" fill="var(--mut)"/><rect x="24" y="${y-19}" width="152" height="19" fill="#ff6b5e"/><rect x="24" y="${b}" width="152" height="19" fill="var(--ink)"/><rect x="24" y="${b+19}" width="152" height="13" fill="var(--mut)"/>${m('+')}${m('−')}${d?`<path d="M214 ${94-d*14}l-10 ${d*20}h20z" fill="var(--hot)"/>`:`<circle cx="214" cy="94" r="6" fill="var(--bg)" stroke="var(--mut)" stroke-width="3"/>`}</svg><h3>${h}</h3><p>${t}</p></article>`}).join('');
+
+// hero
+const cv=$('cv'),x=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W=0,H=0,T=1.2,C={},seen=true;
+const gap=t=>(1-Math.cos(t*1.5))/2;
+function paint(){const s=getComputedStyle(root);for(const k of['bg','ink','mut','hot'])C[k]=s.getPropertyValue('--'+k).trim();draw()}
+function sheet(h,col){const F=Math.min(Math.max(W*.5,330),H*.62),hy=H-F*.75-84,U=W/F*1.15+.2,n=Math.round(U*26),m=15;
+ const P=(i,j)=>{const u=(i/n-.5)*2*U,z=1+j/m*1.3;return[W/2+u*F/z,hy+(.75-h(u,j/m))*F/z,z]};
+ const pts=[];for(let i=0;i<=n;i++){pts[i]=[];for(let j=0;j<=m;j++)pts[i][j]=P(i,j)}
+ x.beginPath();for(let i=0;i<=n;i++)x.lineTo(...pts[i][0].slice(0,2));for(let i=n;i>=0;i--)x.lineTo(...pts[i][m].slice(0,2));x.fillStyle=C.bg;x.globalAlpha=.86;x.fill();
+ x.strokeStyle=col;x.lineCap='round';
+ for(let j=0;j<=m;j++){const near=1-j/m;x.lineWidth=1+near*3.2;for(const o of[0,1]){x.globalAlpha=(o?.95:.3)*(.25+.75*near);x.beginPath();
+  for(let i=o^(j&1);i<n;i+=2){x.moveTo(pts[i][j][0],pts[i][j][1]);x.lineTo(pts[i+1][j][0],pts[i+1][j][1])}
+  if(j<m)for(let i=(o^(j&1)^1);i<=n;i+=2){x.moveTo(pts[i][j][0],pts[i][j][1]);x.lineTo(pts[i][j+1][0],pts[i][j+1][1])}
+  x.stroke()}}x.globalAlpha=1}
+function draw(){if(!W)return;x.clearRect(0,0,W,H);const g=gap(T);
+ sheet((u,v)=>.012*Math.sin(u*5+v*4),C.ink);
+ sheet((u,v)=>.03+g*(.34+.05*Math.sin(u*2.2+T*.8+v*2))+.012*Math.sin(u*5+v*4),C.hot);
+ const y=H-42;x.fillStyle=C.bg;x.fillRect(0,H-84,W,84);x.strokeStyle=C.ink;x.lineWidth=2.5;x.beginPath();
+ for(let p=0;p<=W;p+=3){const s=Math.sin((T-(W-p)/130)*1.5);x.lineTo(p,y-Math.sign(s)*Math.abs(s)**5*26)}x.stroke();
+ x.font='14px Archivo,Arial';x.fillStyle=C.mut;x.fillText('Output current',16,H-8)}
+let last=0;function loop(t){if(seen&&!document.hidden){T+=Math.min(.05,(t-last)/1000);draw()}last=t;requestAnimationFrame(loop)}
+const ro=new ResizeObserver(()=>{const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);draw()});
+paint();ro.observe(cv);const vis=new IntersectionObserver(e=>seen=e[0].isIntersecting);vis.observe(cv);if(!still)requestAnimationFrame(loop);
+
+// current section in the menu
+const links=[...document.querySelectorAll('nav a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55%'});
+links.forEach(a=>spy.observe(document.querySelector(a.hash)));
+}</script></body></html>
