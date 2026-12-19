@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Mehedi Hasan Chaion</title>
-<meta name="claude:search" content="Personal academic website and portfolio of Mehedi Hasan Chaion, a triboelectric energy harvesting researcher at Kwangwoon University. Dark page with an animated woven nanogenerator, then about, citation numbers, research areas, projects, publications, blog, activities and contact sections.">
+<meta name="claude:search" content="Personal academic website and portfolio of Mehedi Hasan Chaion, a triboelectric energy harvesting researcher at Kwangwoon University. Clean white page with one deep blue and an animated woven nanogenerator, then about, citation numbers, research areas, projects, publications, blog, activities and contact sections.">
 <meta name="description" content="Mehedi Hasan Chaion, integrated M.S.–Ph.D. student in Electronic Engineering at Kwangwoon University, Seoul.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,400..800&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#0b0b0c;--bg2:#151517;--ink:#f5f4f2;--mut:#aaa9a6;--line:#343437;--hot:#ff6b5e}
-:root[data-theme=light]{color-scheme:light;--bg:#fff;--bg2:#f1f1f0;--ink:#111112;--mut:#55555a;--line:#cfcfcd;--hot:#d93a2c}
+:root{color-scheme:light;--pop:#1c2f7c;--onpop:#fff;--bg:#fff;--bg2:#f4f4f3;--ink:#16181d;--mut:#565b66;--line:#d8dade;--hot:#2446b8}
+:root[data-theme=dark]{color-scheme:dark;--bg:#14161b;--bg2:#1e2128;--ink:#f3f4f6;--mut:#adb2bd;--line:#3a3f4a;--hot:#93abff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
@@ -42,7 +42,7 @@ nav a{flex:none;padding:10px 11px;text-decoration:none;font-size:15px;font-weigh
 #home{position:relative;height:clamp(620px,calc(100vh - 64px),860px);overflow:hidden;text-align:center;padding:clamp(40px,8vh,84px) 16px 0}
 #home canvas{position:absolute;inset:0;width:100%;height:100%}
 #home>div{position:relative}
-h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112%;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
 #home p{font-size:clamp(17px,2vw,20px);max-width:38em;margin:18px auto 0;color:var(--mut);text-wrap:balance}
 #home p.role{font-size:clamp(20px,2.6vw,26px);color:var(--ink)}
 </style>
@@ -137,9 +137,8 @@ h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112
 <li><b>Transparency International Bangladesh Award</b><span>For top SSC results in Jhenaidah District, 2015</span></li></ul></div></div></section>
 
 <style>
-#contact{background:var(--hot);color:#111}#contact .about{align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#contact{background:var(--pop);color:var(--onpop)}#contact .about{align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 #contact dl{margin:0}.lk{display:flex;flex-wrap:wrap;gap:4px 22px}#contact dt{font-size:15px}#contact dd{margin:0 0 18px;font-size:20px;font-weight:650;overflow-wrap:anywhere}
-[data-theme=light] #contact{color:#fff}
 #contact .about p{margin-top:14px}
 footer{padding:28px max(16px,calc(50vw - 600px));display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:var(--mut);font-size:15px}
 @media(max-width:700px){#contact .about{grid-template-columns:minmax(0,1fr)}}
@@ -152,7 +151,7 @@ footer{padding:28px max(16px,calc(50vw - 600px));display:flex;flex-wrap:wrap;gap
 <script>{
 const $=i=>document.getElementById(i),root=document.documentElement;
 try{const s=localStorage.getItem('mhc-theme');if(s)root.dataset.theme=s}catch{}
-$('theme').onclick=()=>{const t=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=t;try{localStorage.setItem('mhc-theme',t)}catch{};paint()};
+$('theme').onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('mhc-theme',t)}catch{};paint()};
 
 // woven card
 let w='';for(let r=0;r<7;r++)for(let c=0;c<11;c++){const over=(r+c)%2;w+=over?`<rect x="${c*30-4}" y="${r*30+4}" width="28" height="22" rx="3" fill="${r===3?'var(--hot)':'var(--ink)'}"/>`:`<rect x="${c*30-1}" y="${r*30+1}" width="22" height="28" rx="3" fill="var(--mut)"/>`}
@@ -176,8 +175,8 @@ for(const q of d.papers){const e=document.querySelector(`[data-k="${key(q.title)
 
 // four-step guide
 const S=[[0,0,'Touch','The two surfaces meet. One gives up electrons and the other takes them.'],[34,1,'Separate','As the gap opens, electrons flow through the wire to balance the charge.'],[62,0,'Fully apart','The charges are balanced, so the current stops.'],[34,-1,'Press again','The gap closes and the electrons flow back the other way.']];
-$('steps').innerHTML=S.map(([g,d,h,t])=>{const y=94-g/2,b=y+g,m=s=>[0,1,2,3,4].map(i=>`<text x="${44+i*28}" y="${s=='+'?y-3:b+15}" font-size="18" font-weight="700" text-anchor="middle" fill="${s=='+'?'#111':'var(--bg)'}">${s}</text>`).join('');
-return `<article><svg viewBox="0 0 240 190" role="img" aria-label="${h}"><path d="M170 ${y-25}h44V${b+25}H170" fill="none" stroke="var(--mut)" stroke-width="3"/><rect x="24" y="${y-32}" width="152" height="13" fill="var(--mut)"/><rect x="24" y="${y-19}" width="152" height="19" fill="#ff6b5e"/><rect x="24" y="${b}" width="152" height="19" fill="var(--ink)"/><rect x="24" y="${b+19}" width="152" height="13" fill="var(--mut)"/>${m('+')}${m('−')}${d?`<path d="M214 ${94-d*14}l-10 ${d*20}h20z" fill="var(--hot)"/>`:`<circle cx="214" cy="94" r="6" fill="var(--bg)" stroke="var(--mut)" stroke-width="3"/>`}</svg><h3>${h}</h3><p>${t}</p></article>`}).join('');
+$('steps').innerHTML=S.map(([g,d,h,t])=>{const y=94-g/2,b=y+g,m=s=>[0,1,2,3,4].map(i=>`<text x="${44+i*28}" y="${s=='+'?y-3:b+15}" font-size="18" font-weight="700" text-anchor="middle" fill="var(--bg)">${s}</text>`).join('');
+return `<article><svg viewBox="0 0 240 190" role="img" aria-label="${h}"><path d="M170 ${y-25}h44V${b+25}H170" fill="none" stroke="var(--mut)" stroke-width="3"/><rect x="24" y="${y-32}" width="152" height="13" fill="var(--mut)"/><rect x="24" y="${y-19}" width="152" height="19" fill="var(--hot)"/><rect x="24" y="${b}" width="152" height="19" fill="var(--ink)"/><rect x="24" y="${b+19}" width="152" height="13" fill="var(--mut)"/>${m('+')}${m('−')}${d?`<path d="M214 ${94-d*14}l-10 ${d*20}h20z" fill="var(--hot)"/>`:`<circle cx="214" cy="94" r="6" fill="var(--bg)" stroke="var(--mut)" stroke-width="3"/>`}</svg><h3>${h}</h3><p>${t}</p></article>`}).join('');
 
 // hero
 const cv=$('cv'),x=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -194,7 +193,7 @@ function sheet(h,col){const F=Math.min(Math.max(W*.5,330),H*.62),hy=H-F*.75-84,U
   if(j<m)for(let i=(o^(j&1)^1);i<=n;i+=2){x.moveTo(pts[i][j][0],pts[i][j][1]);x.lineTo(pts[i][j+1][0],pts[i][j+1][1])}
   x.stroke()}}x.globalAlpha=1}
 function draw(){if(!W)return;x.clearRect(0,0,W,H);const g=gap(T);
- sheet((u,v)=>.012*Math.sin(u*5+v*4),C.ink);
+ sheet((u,v)=>.012*Math.sin(u*5+v*4),C.mut);
  sheet((u,v)=>.03+g*(.34+.05*Math.sin(u*2.2+T*.8+v*2))+.012*Math.sin(u*5+v*4),C.hot);
  const y=H-42;x.fillStyle=C.bg;x.fillRect(0,H-84,W,84);x.strokeStyle=C.ink;x.lineWidth=2.5;x.beginPath();
  for(let p=0;p<=W;p+=3){const s=Math.sin((T-(W-p)/130)*1.5);x.lineTo(p,y-Math.sign(s)*Math.abs(s)**5*26)}x.stroke();
