@@ -54,8 +54,8 @@ h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112
 <style>
 .about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,6vw,88px);align-items:start}
 .about p{margin-top:18px;max-width:62ch}.about .btn{margin:28px 10px 0 0}
-.card{background:var(--bg2);border-radius:10px;padding:26px}.card img{width:112px;height:112px;object-fit:cover;object-position:46% 0;border-radius:50%;display:block}
-.card dl{margin:20px 0 0}.card dt{color:var(--mut);font-size:15px}.card dd{margin:0 0 14px;font-weight:600}.card dd:last-child{margin:0}
+.card{background:var(--bg2);border-radius:10px;padding:26px}.card{padding:0;overflow:hidden}.card img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.card dl{margin:0;padding:22px 26px 26px}.card dt{color:var(--mut);font-size:15px}.card dd{margin:0 0 14px;font-weight:600}.card dd:last-child{margin:0}
 @media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="about" class="band about">
@@ -64,7 +64,7 @@ h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112
 <p>I trained as a textile engineer in Bangladesh and worked in a knit dyeing factory before moving into research. That background shapes how I look at energy devices: as fibres, fabrics and films that have to bend, breathe and survive on a moving body.</p>
 <p>My interests are nanomaterials, polymer composites, multifunctional polymers, wearable electronics and biomedical applications.</p>
 <a class="btn" href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Google Scholar</a><a class="btn" href="#contact">Get in touch</a></div>
-<div class="card"><img src="chaion.jpg" alt="Mehedi Hasan Chaion speaking into a microphone"><dl><dt>Now</dt><dd>Graduate Research Assistant, ASER Lab</dd><dt>Studying</dt><dd>Integrated M.S.–Ph.D., Electronic Engineering</dd><dt>Before</dt><dd>B.Sc. in Textile Engineering, CGPA 3.67/4.00, 2nd in the department</dd></dl></div></section>
+<div class="card"><img src="profile.jpg" width="558" height="558" alt="Mehedi Hasan Chaion speaking into a microphone"><dl><dt>Now</dt><dd>Graduate Research Assistant, ASER Lab</dd><dt>Studying</dt><dd>Integrated M.S.–Ph.D., Electronic Engineering</dd><dt>Before</dt><dd>B.Sc. in Textile Engineering, CGPA 3.67/4.00, 2nd in the department</dd></dl></div></section>
 
 <style>
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px}
@@ -89,11 +89,12 @@ h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112
 </div></section>
 
 <style>.two{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
-.proj{background:var(--bg);border-radius:10px;overflow:hidden}.proj svg{width:100%}.proj div{padding:24px}.proj p{color:var(--mut);margin-top:10px}.proj small{display:block;font-size:15px;margin-bottom:6px}.proj a{display:inline-block;margin-top:14px;font-weight:600}</style>
+.proj{background:var(--bg);border-radius:10px;overflow:hidden}.proj img{width:100%;height:auto;display:block}.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center}.wide img{height:100%;object-fit:cover}.wide div{padding:clamp(24px,4vw,48px)}.wide h3{font-size:28px}@media(max-width:700px){.wide{grid-column:auto;grid-template-columns:minmax(0,1fr)}.wide h3{font-size:22px}}.proj div{padding:24px}.proj p{color:var(--mut);margin-top:10px}.proj small{display:block;font-size:15px;margin-bottom:6px}.proj a{display:inline-block;margin-top:14px;font-weight:600}</style>
 <section id="projects" class="band alt"><h2>Featured projects</h2>
 <div class="grid two">
-<article class="proj"><svg id="fib" viewBox="0 0 560 250" aria-hidden="true"></svg><div><small>Ongoing, ASER Lab</small><h3>Nanofiber triboelectric nanogenerators</h3><p>Nanomaterial-based nanofiber devices for energy harvesting and self-powered sensing in biomedical applications. I control the fibre shape through the electrospinning settings, then build the mats into working devices.</p></div></article>
-<article class="proj"><svg id="coat" viewBox="0 0 560 250" aria-hidden="true"></svg><div><small>Published 2024, JUST</small><h3>Multifunctional coating on cotton</h3><p>One coating that makes ordinary cotton fabric electrically conductive, antibacterial and flame retardant at the same time.</p><a href="https://doi.org/10.1016/j.heliyon.2024.e37120">Read the paper in Heliyon</a></div></article>
+<article class="proj wide"><img src="electrospinning.jpg" width="1128" height="752" alt="Electrospinning machine with a syringe above a foil-covered collector under a bright lamp"><div><small>Ongoing, ASER Lab</small><h3>Nanofiber triboelectric nanogenerators</h3><p>Nanomaterial-based nanofiber devices for energy harvesting and self-powered sensing in biomedical applications.</p><p>Electrospinning pulls a polymer solution into fibres far thinner than a hair. I control the fibre shape through the machine settings, then build the mats into working devices.</p></div></article>
+<article class="proj"><img src="pressure-sensor.jpg" width="1128" height="634" alt="Round white fabric pressure sensor with two side tabs and a stitched border"><div><small>Since September 2025</small><h3>Fabric pressure sensor</h3><p>A stitched textile sensor that uses Velostat, a film whose electrical resistance falls when it is pressed.</p></div></article>
+<article class="proj"><img src="cotton-sem.jpg" width="812" height="450" alt="Electron microscope images: smooth untreated cotton fibres on the left, rougher treated fibres on the right, with 10 micrometre scale bars"><div><small>2022 to 2023, published 2024</small><h3>Multifunctional coating on cotton</h3><p>One coating that makes cotton fabric electrically conductive, antibacterial and flame retardant. Under the electron microscope: untreated fibres on the left, treated fibres on the right.</p><a href="https://doi.org/10.1016/j.heliyon.2024.e37120">Read the paper in Heliyon</a></div></article>
 </div></section>
 
 <style>.pubs{list-style:none;padding:0;margin:14px 0 0}.pubs li{display:grid;grid-template-columns:72px minmax(0,1fr) 130px;gap:8px 24px;padding:22px 0;border-top:1px solid var(--line)}
@@ -101,12 +102,12 @@ h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112
 #research h3{margin-top:44px}@media(max-width:700px){.pubs li{grid-template-columns:minmax(0,1fr)}.pubs .n{text-align:left}.pubs .n b{display:inline;font-size:20px;margin-right:5px}}</style>
 <section id="research" class="band"><h2>Publications</h2><div id="pubs"></div></section>
 
-<style>.sk{grid-template-columns:repeat(4,minmax(0,1fr))}.sk div{border-top:3px solid var(--ink);padding-top:14px}.sk p{color:var(--mut);margin-top:8px}@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.sk{grid-template-columns:minmax(0,1fr)}}</style>
-<section id="skills" class="band alt"><h2>In the lab</h2><div class="grid sk">
+<style>.lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);margin-top:40px;align-items:center}.lab img{width:100%;height:auto;border-radius:10px;display:block}.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}.sk div{border-top:3px solid var(--ink);padding-top:14px}.sk p{color:var(--mut);margin-top:8px}@media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){.sk{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="skills" class="band alt"><h2>In the lab</h2><div class="lab"><img src="machine.jpg" width="1056" height="792" alt="Electrospinning cabinet with glass doors and a high voltage warning sign"><div class="sk">
 <div><h3>Make</h3><p>Electrospinning of PEO, PVDF-HFP and nylon 6; synthesis of MXene, MOF and COF; hydrogels; thin films; laser-induced graphene; 3D printing</p></div>
 <div><h3>Characterize</h3><p>SEM, TEM, EDS, FTIR and XRD</p></div>
 <div><h3>Test</h3><p>Oscilloscope, linear motor and force gauge measurements of device output</p></div>
-<div><h3>Software</h3><p>OriginPro, AutoCAD, Microsoft Office, Mendeley and Zotero</p></div></div></section>
+<div><h3>Software</h3><p>OriginPro, AutoCAD, Microsoft Office, Mendeley and Zotero</p></div></div></div></section>
 
 <style>
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}.steps svg{width:100%;background:var(--bg2);border-radius:10px;margin-bottom:14px}.steps p{color:var(--mut);margin-top:6px;font-size:16px}
@@ -116,8 +117,8 @@ h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112
 <p class="lead">A short guide to the contact-separation nanogenerator, the simplest kind to picture. One press and release gives two pulses of current, in opposite directions.</p>
 <div class="steps" id="steps"></div></section>
 
-<style>.act{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);margin-top:40px}.act ul{list-style:none;margin:14px 0 0;padding:0}.act li{padding:16px 0;border-top:1px solid var(--line)}.act li b{display:block}.act li span{color:var(--mut)}@media(max-width:700px){.act{grid-template-columns:minmax(0,1fr)}}</style>
-<section id="activities" class="band alt"><h2>Experience and activities</h2><div class="act">
+<style>figure{margin:40px 0 0}figure img{width:100%;height:auto;max-height:560px;object-fit:cover;object-position:50% 75%;border-radius:10px;display:block}figcaption{color:var(--mut);font-size:15px;margin-top:10px}.act{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);margin-top:40px}.act ul{list-style:none;margin:14px 0 0;padding:0}.act li{padding:16px 0;border-top:1px solid var(--line)}.act li b{display:block}.act li span{color:var(--mut)}@media(max-width:700px){.act{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="activities" class="band alt"><h2>Experience and activities</h2><figure><img src="talk.jpg" width="1128" height="634" alt="Mehedi Hasan Chaion presenting with a microphone to people seated around meeting tables"><figcaption>Presenting to a workshop group</figcaption></figure><div class="act">
 <div><h3>Experience</h3><ul>
 <li><b>Graduate Research Assistant, ASER Lab, Kwangwoon University</b><span>March 2026 to now, Seoul</span></li>
 <li><b>Research Assistant, Jashore University of Science and Technology</b><span>November 2024 to February 2026, Bangladesh</span></li>
@@ -133,14 +134,14 @@ h1{font-size:clamp(38px,7vw,84px);line-height:1;font-weight:800;font-stretch:112
 
 <style>
 #contact{background:var(--hot);color:#111}#contact .about{align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-#contact dl{margin:0}#contact dt{font-size:15px}#contact dd{margin:0 0 18px;font-size:20px;font-weight:650;overflow-wrap:anywhere}
+#contact dl{margin:0}.lk{display:flex;flex-wrap:wrap;gap:4px 22px}#contact dt{font-size:15px}#contact dd{margin:0 0 18px;font-size:20px;font-weight:650;overflow-wrap:anywhere}
 [data-theme=light] #contact{color:#fff}
 #contact .about p{margin-top:14px}
 footer{padding:28px max(16px,calc(50vw - 600px));display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:var(--mut);font-size:15px}
 @media(max-width:700px){#contact .about{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="contact" class="band"><div class="about"><div><h2>Let’s talk about research</h2><p>I am happy to hear about collaborations, questions on energy harvesting, and ideas that connect textiles with electronics.</p></div>
-<dl><dt>Email</dt><dd><a href="mailto:chaionjust@gmail.com">chaionjust@gmail.com</a></dd><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/chaion">linkedin.com/in/chaion</a></dd><dt>Google Scholar</dt><dd><a href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Mehedi Hasan Chaion</a></dd><dt>Location</dt><dd>ASER Lab, Room 607, Research Building, Kwangwoon University, Seoul, Republic of Korea</dd></dl></div></section>
+<dl><dt>Email</dt><dd><a href="mailto:chaionjust@gmail.com">chaionjust@gmail.com</a></dd><dt>Social</dt><dd class="lk"><a href="https://www.linkedin.com/in/chaion">LinkedIn</a><a href="https://x.com/MHChaion">X</a></dd><dt>Research profiles</dt><dd class="lk"><a href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0001-9405-1447">ORCID</a><a href="https://www.researchgate.net/profile/Mehedi-Chaion">ResearchGate</a></dd><dt>Location</dt><dd>ASER Lab, Room 607, Research Building, Kwangwoon University, Seoul, Republic of Korea</dd></dl></div></section>
 </main>
 <footer><span>© 2026 Mehedi Hasan Chaion</span><a href="#home">Back to top</a></footer>
 
@@ -152,13 +153,6 @@ $('theme').onclick=()=>{const t=root.dataset.theme==='light'?'dark':'light';root
 // woven card
 let w='';for(let r=0;r<7;r++)for(let c=0;c<11;c++){const over=(r+c)%2;w+=over?`<rect x="${c*30-4}" y="${r*30+4}" width="28" height="22" rx="3" fill="${r===3?'var(--hot)':'var(--ink)'}"/>`:`<rect x="${c*30-1}" y="${r*30+1}" width="22" height="28" rx="3" fill="var(--mut)"/>`}
 $('weave').innerHTML=w;
-
-// project pictures
-let f='<rect width="560" height="250" fill="var(--bg2)"/>',k=7;const R=()=>(k=k*16807%2147483647)/2147483647;
-for(let i=0;i<64;i++){const a=R()*560,b=R()*560,c=R()*250,d=R()*250,q=i/64,top=R()<.5;f+=`<path d="M${top?a:-10} ${top?-10:c}Q${R()*560} ${R()*250} ${top?b:570} ${top?260:d}" fill="none" stroke="${i%9==8?'var(--hot)':q>.5?'var(--ink)':'var(--mut)'}" stroke-width="${1.5+q*5}" opacity="${.2+q*.8}"/>`}
-$('fib').innerHTML=f;
-let z='<rect width="560" height="250" fill="var(--bg2)"/>';for(let r=0;r<9;r++)for(let c=0;c<19;c++){const o=(r+c)%2,h=c*30>250+r*12;z+=`<rect x="${c*30-(o?4:1)}" y="${r*30+(o?4:1)}" width="${o?28:22}" height="${o?22:28}" rx="4" fill="${h?'var(--hot)':o?'var(--ink)':'var(--mut)'}" ${h&&!o?'opacity=".6"':''}/>`}
-$('coat').innerHTML=z;
 
 // publications
 const P=[['Journal articles',[
