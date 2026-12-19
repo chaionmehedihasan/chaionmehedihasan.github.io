@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Mehedi Hasan Chaion</title>
-<meta name="claude:search" content="Personal academic website and portfolio of Mehedi Hasan Chaion, a triboelectric energy harvesting researcher at Kwangwoon University. Academic page in deep teal and warm orange with a woven edge motif, a portrait and an animated woven nanogenerator, then about, citation numbers, research areas, projects, publications, blog, activities and contact sections.">
+<meta name="claude:search" content="Personal academic website and portfolio of Mehedi Hasan Chaion, a triboelectric energy harvesting researcher at Kwangwoon University. Academic page in deep teal and warm orange with a woven edge motif, a looping laboratory video behind the title, then about, citation numbers, research areas, projects, publications, blog, activities and contact sections.">
 <meta name="description" content="Mehedi Hasan Chaion, integrated M.S.–Ph.D. student in Electronic Engineering at Kwangwoon University, Seoul.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,600..700&display=swap">
@@ -35,22 +35,22 @@ nav a{flex:none;padding:11px;text-decoration:none;font-size:16px;font-weight:600
 
 <style>
 #home{position:relative;background:var(--deep);color:#fff;overflow:hidden}
-#home canvas{position:absolute;left:0;bottom:0;width:100%;height:190px}
-.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:clamp(28px,5vw,72px);padding:0 max(16px,calc(50vw - 600px))}
-.say{padding:clamp(32px,4.4vw,58px) 0 190px}
+#vid,.veil{position:absolute;inset:0;width:100%;height:100%}#vid{object-fit:cover}
+.veil{background:linear-gradient(90deg,rgb(9 44 60/.92) 0,rgb(9 44 60/.8) 38%,rgb(9 44 60/.6) 52%,rgb(9 44 60/.12) 76%,rgb(9 44 60/.12) 100%)}
+.ctl{display:flex;align-items:center;gap:10px;margin-top:clamp(28px,4vw,52px);font-size:15px;color:#c9dbe2}.ctl button{width:44px;height:44px;border:1px solid #7fa3b1;background:rgb(9 44 60/.6);color:#fff;cursor:pointer;display:grid;place-items:center}.ctl button:hover{background:#fff;color:#13282f}
+.hero{position:relative;display:grid;min-height:clamp(480px,66vh,620px);padding:0 max(16px,calc(50vw - 600px))}
+.say{max-width:660px;padding:clamp(40px,5.4vw,72px) 0 36px;display:flex;flex-direction:column;justify-content:center}
 h1{font-size:clamp(38px,5.4vw,64px);line-height:1;letter-spacing:-.028em;text-wrap:balance}
-.say p{font-size:21px;line-height:1.42;margin-top:18px;max-width:31em}.say p+p{color:#c9dbe2;margin-top:12px}
+.say p{font-size:21px;line-height:1.42;margin-top:18px;max-width:31em}.say p+p{color:#dbe8ed;margin-top:12px}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.links a{padding:9px 18px;border:1px solid #7fa3b1;text-decoration:none;font-weight:600}.links a:first-child{background:#f39a62;border-color:#f39a62;color:#13282f}.links a:hover{background:#fff;border-color:#fff;color:#13282f}
-.hero img{width:100%;height:calc(100% - 36px);min-height:400px;object-fit:cover;align-self:end;margin-top:36px}
 .fig{background:var(--deeper);color:#fff}.f{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:22px max(16px,calc(50vw - 600px)) 16px}
 .f div{display:flex;align-items:baseline;gap:12px}.fig b{font-size:40px;line-height:1;color:#f9b98f}.f span{order:2;line-height:1.25}.fig p{padding:0 max(16px,calc(50vw - 600px)) 16px;font-size:15px;color:#a9c3cd}
-@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero img{height:auto;min-height:0;aspect-ratio:1;order:-1;margin-top:16px}.say{padding-top:26px}.f{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:460px){.f div{display:block}.f span{margin-top:4px}}
+@media(max-width:820px){.veil{background:rgb(9 44 60/.84)}.hero{min-height:0}.f{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.f div{display:block}.f span{display:block}.f span{margin-top:4px}}
 </style>
-<main><section id="home"><canvas id="cv" role="img" aria-label="Animation: two woven layers touch and separate, and each movement produces a pulse of current"></canvas>
+<main><section id="home"><video id="vid" src="intro.mp4" poster="intro.jpg" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video><div class="veil"></div>
 <div class="hero"><div class="say"><h1>Mehedi Hasan Chaion</h1><p>Graduate Research Assistant, Advanced Sensor and Energy Research (ASER) Laboratory, Kwangwoon University, Seoul</p><p>I make polymer nanofibers into soft devices that turn touch and movement into electricity.</p>
-<div class="links"><a href="#research">Publications</a><a href="#projects">Projects</a><a href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Google Scholar</a><a href="#contact">Contact</a></div></div>
-<img src="profile.jpg" width="558" height="558" alt="Mehedi Hasan Chaion speaking into a microphone"></div></section>
+<div class="links"><a href="#research">Publications</a><a href="#projects">Projects</a><a href="https://scholar.google.com/citations?user=E513RsEAAAAJ">Google Scholar</a><a href="#contact">Contact</a></div><div class="ctl"><button id="pp" aria-label="Pause background video"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path id="ppi" d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></button><span>Illustrative video</span></div></div></div></section>
 <div class="fig"><div class="f"><div><b id="cit">301</b><span>citations</span></div><div><b id="hix">3</b><span>h-index</span></div><div><b>6</b><span>journal papers and book chapters</span></div><div><b>2+</b><span>years in research</span></div></div><p>Citations and h-index from Google Scholar, checked <span id="chk">13 December 2026</span>.</p></div>
 
 <style>
@@ -152,7 +152,7 @@ footer{background:var(--deeper);color:#a9c3cd;padding:16px max(16px,calc(50vw - 
 <script>{
 const $=i=>document.getElementById(i),root=document.documentElement;
 try{const s=localStorage.getItem('mhc-theme');if(s)root.dataset.theme=s}catch{}
-$('theme').onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('mhc-theme',t)}catch{};paint()};
+$('theme').onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('mhc-theme',t)}catch{}};
 
 // woven card
 let w='';for(let r=0;r<7;r++)for(let c=0;c<11;c++){const over=(r+c)%2;w+=over?`<rect x="${c*30-4}" y="${r*30+4}" width="28" height="22" rx="3" fill="${r===3?'var(--hot)':'var(--ink)'}"/>`:`<rect x="${c*30-1}" y="${r*30+1}" width="22" height="28" rx="3" fill="var(--mut)"/>`}
@@ -185,29 +185,12 @@ const S=[[0,0,'Touch','The two surfaces meet. One gives up electrons and the oth
 $('steps').innerHTML=S.map(([g,d,h,t])=>{const y=94-g/2,b=y+g,m=s=>[0,1,2,3,4].map(i=>`<text x="${44+i*28}" y="${s=='+'?y-3:b+15}" font-size="18" font-weight="700" text-anchor="middle" fill="var(--bg)">${s}</text>`).join('');
 return `<article><svg viewBox="0 0 240 190" role="img" aria-label="${h}"><path d="M170 ${y-25}h44V${b+25}H170" fill="none" stroke="var(--mut)" stroke-width="3"/><rect x="24" y="${y-32}" width="152" height="13" fill="var(--mut)"/><rect x="24" y="${y-19}" width="152" height="19" fill="var(--hot)"/><rect x="24" y="${b}" width="152" height="19" fill="var(--ink)"/><rect x="24" y="${b+19}" width="152" height="13" fill="var(--mut)"/>${m('+')}${m('−')}${d?`<path d="M214 ${94-d*14}l-10 ${d*20}h20z" fill="var(--hot)"/>`:`<circle cx="214" cy="94" r="6" fill="var(--bg)" stroke="var(--mut)" stroke-width="3"/>`}</svg><h3>${h}</h3><p>${t}</p></article>`}).join('');
 
-// hero
-const cv=$('cv'),x=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-let W=0,H=0,T=1.2,C={},seen=true;
-const gap=t=>(1-Math.cos(t*1.5))/2;
-function paint(){C={bg:'#0d3b4f',ink:'#ffffff',mut:'#9dbcc8',hot:'#f39a62'};draw()}
-function sheet(h,col){const F=H*.8,hy=H-F*.75-52,U=W/F*1.15+.2,n=Math.round(U*26),m=15;
- const P=(i,j)=>{const u=(i/n-.5)*2*U,z=1+j/m*1.3;return[W/2+u*F/z,hy+(.75-h(u,j/m))*F/z,z]};
- const pts=[];for(let i=0;i<=n;i++){pts[i]=[];for(let j=0;j<=m;j++)pts[i][j]=P(i,j)}
- x.beginPath();for(let i=0;i<=n;i++)x.lineTo(...pts[i][0].slice(0,2));for(let i=n;i>=0;i--)x.lineTo(...pts[i][m].slice(0,2));x.fillStyle=C.bg;x.globalAlpha=.86;x.fill();
- x.strokeStyle=col;x.lineCap='round';
- for(let j=0;j<=m;j++){const near=1-j/m;x.lineWidth=.8+near*1.7;for(const o of[0,1]){x.globalAlpha=(o?.95:.3)*(.25+.75*near);x.beginPath();
-  for(let i=o^(j&1);i<n;i+=2){x.moveTo(pts[i][j][0],pts[i][j][1]);x.lineTo(pts[i+1][j][0],pts[i+1][j][1])}
-  if(j<m)for(let i=(o^(j&1)^1);i<=n;i+=2){x.moveTo(pts[i][j][0],pts[i][j][1]);x.lineTo(pts[i][j+1][0],pts[i][j+1][1])}
-  x.stroke()}}x.globalAlpha=1}
-function draw(){if(!W)return;x.clearRect(0,0,W,H);const g=gap(T);
- sheet((u,v)=>.012*Math.sin(u*5+v*4),C.mut);
- sheet((u,v)=>.03+g*(.34+.05*Math.sin(u*2.2+T*.8+v*2))+.012*Math.sin(u*5+v*4),C.hot);
- const y=H-26;x.fillStyle=C.bg;x.fillRect(0,H-52,W,52);x.strokeStyle=C.ink;x.lineWidth=1.6;x.beginPath();
- for(let p=0;p<=W;p+=3){const s=Math.sin((T-(W-p)/130)*1.5);x.lineTo(p,y-Math.sign(s)*Math.abs(s)**5*16)}x.stroke();
- }
-let last=0;function loop(t){if(seen&&!document.hidden){T+=Math.min(.05,(t-last)/1000);draw()}last=t;requestAnimationFrame(loop)}
-const ro=new ResizeObserver(()=>{const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);draw()});
-paint();ro.observe(cv);const vis=new IntersectionObserver(e=>seen=e[0].isIntersecting);vis.observe(cv);if(!still)requestAnimationFrame(loop);
+// background video: still picture for reduced motion or data saving
+const vid=$('vid'),quiet=matchMedia('(prefers-reduced-motion:reduce)').matches||navigator.connection?.saveData;let want=!quiet;
+const icon=()=>{$('ppi').setAttribute('d',vid.paused?'M3 1l11 7-11 7z':'M3 2h4v12H3zM9 2h4v12H9z');$('pp').setAttribute('aria-label',vid.paused?'Play background video':'Pause background video')};
+vid.onplay=vid.onpause=icon;icon();const go=()=>vid.play().catch(icon);
+$('pp').onclick=()=>{want=vid.paused;want?go():vid.pause()};
+const vis=new IntersectionObserver(e=>{if(e[0].isIntersecting){if(want)go()}else vid.pause()});vis.observe(vid);
 
 // current section in the menu
 const links=[...document.querySelectorAll('nav a')];
