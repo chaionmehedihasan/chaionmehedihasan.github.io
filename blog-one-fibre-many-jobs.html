@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>One fibre, many jobs | Mehedi Hasan Chaion</title>
+<meta name="description" content="Five recent papers on smart textiles, from liquid-metal fibres to fabric nanogenerators.">
+<meta name="claude:search" content="Blog article by Mehedi Hasan Chaion reviewing five recent papers on electronic textiles and fabric triboelectric nanogenerators, from Nature, Science Advances, Advanced Functional Materials and Advanced Energy Materials, with two original diagrams and a comparison table.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,600..700&display=swap">
+<style>
+:root{color-scheme:light;--deep:#0d3b4f;--deeper:#092c3c;--bg:#fff;--bg2:#eef3f4;--card:#fff;--ink:#1c2529;--mut:#515e64;--line:#cdd7da;--hot:#0b6384;--warm:#b4501b;--serif:"Source Serif 4",Georgia,"Times New Roman",serif}
+:root[data-theme=dark]{color-scheme:dark;--bg:#11191d;--bg2:#182328;--card:#1f2c32;--ink:#eef3f4;--mut:#a9b8be;--line:#344349;--hot:#7fc6e0;--warm:#f3a273}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3","Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0}ul{list-style:none;padding:0}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}svg,img{display:block;max-width:100%}
+h1,h2,h3,.pubs a,.pubs strong,.n b,.fig b{font-family:var(--serif)}
+h2{font-size:clamp(28px,3.2vw,36px);line-height:1.1;letter-spacing:-.02em;text-wrap:balance}h3{font-size:21px;line-height:1.25;letter-spacing:-.01em}
+.band{padding:clamp(40px,4.6vw,64px) max(16px,calc(50vw - 600px))}.alt{background:var(--bg2)}
+.head{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;align-items:baseline;margin-bottom:28px}.head p{color:var(--mut);max-width:56ch}
+.g{display:grid;gap:24px}.mut{color:var(--mut)}
+.selvedge{height:8px;background:repeating-linear-gradient(90deg,#0d3b4f 0 16px,#f39a62 16px 24px,#0d3b4f 24px 40px,#9dbcc8 40px 48px)}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.top{background:var(--deep);color:#fff}.top h1{font:700 clamp(36px,5.4vw,60px)/1.04 var(--serif);letter-spacing:-.028em;max-width:15ch}.top p{font-size:21px;line-height:1.45;margin-top:16px;max-width:36em;color:#dbe8ed}.top a{color:#c9dbe2;font-size:16px;display:inline-block;margin-bottom:22px}
+article{max-width:752px;margin:auto;padding:44px 16px 56px;font-size:19px;line-height:1.6}article h2{margin:44px 0 12px}article p+p{margin-top:16px}article p a{color:var(--hot)}
+figure{margin:28px 0}figure svg{width:100%;background:var(--bg2);padding:14px}figcaption{font-size:16px;color:var(--mut);margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:17px;line-height:1.4;margin-top:20px}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--line)}th{font-weight:600;color:var(--mut)}
+.refs{font-size:17px;padding-left:22px;list-style:decimal}.refs li{margin-top:12px;line-height:1.45}.refs a{color:var(--hot)}.note{background:var(--bg2);padding:18px 22px;margin-top:36px;font-size:17px}
+@media(max-width:600px){table,tbody,tr,td{display:block}thead{display:none}tr{padding:12px 0;border-top:1px solid var(--line)}td{border:0;padding:2px 0}td:first-child{font-weight:700}td::before{content:attr(data-l);color:var(--mut)}}
+.top time{display:block;color:#f9b98f;font-weight:600;margin-top:18px}</style></head><body>
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg)}
+.bar{display:flex;align-items:center;gap:20px;height:62px;padding:0 max(16px,calc(50vw - 600px))}
+.logo{font:700 20px/1 var(--serif);letter-spacing:-.01em;text-decoration:none;flex:none}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:11px;text-decoration:none;font-size:16px;font-weight:600;color:var(--mut)}nav a:hover,nav a.on{color:var(--hot)}
+#theme{flex:none;width:44px;height:44px;background:none;border:0;color:inherit;cursor:pointer;display:grid;place-items:center}
+@media(max-width:860px){header{position:static}.bar{flex-wrap:wrap;height:auto;gap:0 8px;padding-top:6px;padding-bottom:6px}.logo{flex:1}nav{order:3;flex:0 0 100%;flex-wrap:wrap;margin:0 0 0 -8px}nav a{padding:9px 8px}}
+</style>
+<header><div class="bar"><a class="logo" href="index.html#home">M. H. Chaion</a>
+<nav aria-label="Main"><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#research">Research</a><a href="index.html#skills">Skills</a><a href="lab.html">Lab</a><a class="on" href="blog.html">Blog</a><a href="index.html#activities">Activities</a><a href="index.html#contact">Contact</a></nav>
+<button id="theme" aria-label="Switch light or dark"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button></div><div class="selvedge"></div></header>
+<section class="band top"><a href="blog.html">All articles</a><h1>One fibre, many jobs</h1><p>Five recent papers move sensing, power and even a screen into the textile itself. The hard part is now keeping it all working while the wearer moves.</p><time datetime="2026-12-20">20 December 2026</time></section>
+<article>
+<p>Clothes bend, stretch, rub and go through the wash. Electronics usually dislike all four. The papers below, from 2025 and 2026, answer this in different ways, but they share one idea: put the function inside the fibre or fabric, and stop gluing hard parts onto soft cloth.</p>
+<h2>Remove the joint, remove the weak point</h2>
+<p>Smart textiles often break where two materials meet. <a href="https://doi.org/10.1126/sciadv.aek3971">Qu and co-workers</a> remove that meeting point. They wet-spin a polyurethane fibre filled with tiny liquid-metal droplets. As made, the fibre is stiff. Stretch one section and the droplets burst and join up, so that section turns soft and stays conductive. One continuous fibre then has stiff parts that sense or heat, and soft parts that take the strain.</p>
+<figure><svg viewBox="0 0 720 330" role="img" aria-label="Top: two parts joined by glue, with a crack at the joint when bent. Bottom: one continuous fibre with stiff ends and a soft middle.">
+<g font-family="Source Sans 3,Arial" font-size="19" fill="var(--ink)"><text x="20" y="30" font-weight="700">Separate parts, bonded</text>
+<rect x="20" y="62" width="190" height="34" rx="6" fill="var(--hot)"/><path d="M236 79q12.4 -26 24.8 0t24.8 0q12.4 -26 24.8 0t24.8 0q12.4 -26 24.8 0t24.8 0q12.4 -26 24.8 0t24.8 0q12.4 -26 24.8 0t24.8 0" fill="none" stroke="var(--mut)" stroke-width="12"/><rect x="510" y="62" width="190" height="34" rx="6" fill="var(--hot)"/>
+<rect x="204" y="54" width="36" height="50" rx="5" fill="var(--warm)"/><rect x="480" y="54" width="36" height="50" rx="5" fill="var(--warm)"/><path d="M222 50l-7 18 13 12-11 14 8 16M498 50l-7 18 13 12-11 14 8 16" fill="none" stroke="var(--bg)" stroke-width="4"/>
+<text x="222" y="132" text-anchor="middle">joint fails</text><text x="498" y="132" text-anchor="middle">joint fails</text>
+<text x="20" y="200" font-weight="700">One fibre, programmed by stretching</text>
+<path d="M20 248H220q11.7 -24 23.3 0t23.3 0q11.7 -24 23.3 0t23.3 0q11.7 -24 23.3 0t23.3 0q11.7 -24 23.3 0t23.3 0q11.7 -24 23.3 0t23.3 0q11.7 -24 23.3 0t23.3 0H700" fill="none" stroke="var(--hot)" stroke-width="30" stroke-linejoin="round" opacity=".22"/><path d="M20 248H220" stroke="var(--hot)" stroke-width="22"/><path d="M220 248q11.7 -24 23.3 0t23.3 0q11.7 -24 23.3 0t23.3 0q11.7 -24 23.3 0t23.3 0q11.7 -24 23.3 0t23.3 0q11.7 -24 23.3 0t23.3 0q11.7 -24 23.3 0t23.3 0" fill="none" stroke="var(--hot)" stroke-width="9"/><path d="M500 248H700" stroke="var(--hot)" stroke-width="22"/>
+<text x="120" y="306" text-anchor="middle">stiff: senses, heats</text><text x="360" y="306" text-anchor="middle">soft: takes the stretch</text><text x="600" y="306" text-anchor="middle">stiff: senses, heats</text></g></svg><figcaption>Own drawing of the idea in Qu et al. (2026). Not to scale.</figcaption></figure>
+<p>Stiffness could differ by up to 9.23 times along a fibre, and resistance changed by less than 3% at 100% strain. The direct comparison is the most convincing part. In stretching tests, a communication patch joined with silver paste failed after about 600 cycles, while the one-fibre version stayed stable for the full 2,000. It also came through 16 wash and dry cycles with resistance within 0.8% of its starting value.</p>
+<h2>Let movement help the battery</h2>
+<p>Bending normally shortens the life of a fibre battery. <a href="https://doi.org/10.1126/sciadv.aef4338">Xiao and co-workers</a> wrap a zinc and manganese dioxide battery in a soft magnetic sheath. The magnetic field evens out how zinc deposits on the electrode. At 1 A/g, average life rose from 271 to 1,284 cycles when flat, and from 80 to 1,080 cycles when bent.</p>
+<p>The same magnetic sheath also harvests energy. Woven into cloth with a copper coil on the sleeve, it reached a peak of 117.5 mW/m² at an arm swing of 3 Hz, a running pace. This is electromagnetic harvesting, so it is a useful rival to compare with triboelectric fabric. The breathing and gesture recognition scores, 99.5% and 97.0%, came from five people with models trained for each person, so they do not yet show that the system works for a new wearer.</p>
+<h2>Triboelectric fabric meets the factory</h2>
+<p>For triboelectric textiles, <a href="https://doi.org/10.1002/adfm.74388">Chen and co-workers</a> focus on a practical question: can a textile mill make it? Their fabric pairs sueded polyethylene and nylon with sprayed silicone rubber particles and a porous polyurethane spacer. They report 315 V open-circuit voltage, 118 mW/m² and a device more than eight times lighter than earlier systems, using standard textile processes. It is waterproof and harvests from rain, wind and body movement.</p>
+<figure><svg viewBox="0 0 720 300" role="img" aria-label="Layers of a fabric nanogenerator: nylon fabric, porous polyurethane spacer, polyethylene fabric with silicone rubber particles.">
+<g font-family="Source Sans 3,Arial" font-size="19" fill="var(--ink)"><rect x="20" y="60" width="330" height="38" fill="var(--hot)"/>
+<g fill="var(--bg2)" stroke="var(--mut)" stroke-width="3"><rect x="20" y="104" width="330" height="76"/><circle cx="44" cy="126" r="10" fill="var(--bg)"/><circle cx="79" cy="126" r="10" fill="var(--bg)"/><circle cx="114" cy="126" r="10" fill="var(--bg)"/><circle cx="149" cy="126" r="10" fill="var(--bg)"/><circle cx="184" cy="126" r="10" fill="var(--bg)"/><circle cx="219" cy="126" r="10" fill="var(--bg)"/><circle cx="254" cy="126" r="10" fill="var(--bg)"/><circle cx="289" cy="126" r="10" fill="var(--bg)"/><circle cx="324" cy="126" r="10" fill="var(--bg)"/><circle cx="60" cy="158" r="10" fill="var(--bg)"/><circle cx="95" cy="158" r="10" fill="var(--bg)"/><circle cx="130" cy="158" r="10" fill="var(--bg)"/><circle cx="165" cy="158" r="10" fill="var(--bg)"/><circle cx="200" cy="158" r="10" fill="var(--bg)"/><circle cx="235" cy="158" r="10" fill="var(--bg)"/><circle cx="270" cy="158" r="10" fill="var(--bg)"/><circle cx="305" cy="158" r="10" fill="var(--bg)"/><circle cx="340" cy="158" r="10" fill="var(--bg)"/></g>
+<circle cx="32" cy="187" r="7" fill="var(--warm)"/><circle cx="58" cy="187" r="7" fill="var(--warm)"/><circle cx="84" cy="187" r="7" fill="var(--warm)"/><circle cx="110" cy="187" r="7" fill="var(--warm)"/><circle cx="136" cy="187" r="7" fill="var(--warm)"/><circle cx="162" cy="187" r="7" fill="var(--warm)"/><circle cx="188" cy="187" r="7" fill="var(--warm)"/><circle cx="214" cy="187" r="7" fill="var(--warm)"/><circle cx="240" cy="187" r="7" fill="var(--warm)"/><circle cx="266" cy="187" r="7" fill="var(--warm)"/><circle cx="292" cy="187" r="7" fill="var(--warm)"/><circle cx="318" cy="187" r="7" fill="var(--warm)"/><circle cx="344" cy="187" r="7" fill="var(--warm)"/><rect x="20" y="192" width="330" height="38" fill="var(--ink)"/>
+<path d="M185 14v30m-12-12l12 14 12-14M185 284v-30m-12 12l12-14 12 14" fill="none" stroke="var(--warm)" stroke-width="5"/>
+<text x="378" y="86">Nylon fabric, sueded</text><text x="378" y="149">Porous polyurethane spacer</text><text x="378" y="193">Silicone rubber particles</text><text x="378" y="224">Polyethylene fabric, sueded</text></g></svg><figcaption>Own simplified drawing of the layers named by Chen et al. (2026). Electrodes are left out, and the side carrying the particles is assumed.</figcaption></figure>
+<h2>From our lab: nanofibres that read a hand sign</h2>
+<p>My colleagues at the ASER Lab, <a href="https://doi.org/10.1002/aenm.202505692">Islam and co-workers</a>, built a stretchable, breathable nanogenerator entirely from electrospun nanofibres. One side is polyurethane with a porous organic framework as filler, the other a PVDF-HFP and TPU blend. Five sensors, one on each finger, turn hand shapes into voltage signals for sign language. According to <a href="https://www.nanowerk.com/spotlight/spotid=68114.php">a Nanowerk report on the paper</a>, output falls as humidity rises from 25% to 63%. Sweat and damp air remain a real problem for triboelectric wearables in general.</p>
+<h2>A sleeve that is also a screen</h2>
+<p>The boldest result is in Nature. <a href="https://doi.org/10.1038/s41586-026-11128-9">Fu and co-workers</a> put addressable pixels, wiring and a touch-sensing layer inside a single fibre, then built it into a garment sleeve. The sleeve shows 96 × 54 pixels at 30 frames per second and responds to touch. It is not a nanogenerator, but it shows how much a future textile power source may have to feed.</p>
+<h2>Side by side</h2>
+<table><thead><tr><th>Paper</th><th>What the textile does</th><th>Headline result</th></tr></thead><tbody>
+<tr><td>Qu 2026</td><td>Touch, heat, wireless link</td><td>Under 3% resistance change at 100% strain</td></tr>
+<tr><td>Xiao 2026</td><td>Battery, harvester, sensor</td><td>1,080 cycles while bent, against 80</td></tr>
+<tr><td>Chen 2026</td><td>Triboelectric harvester, sensor</td><td>315 V, 118 mW/m²</td></tr>
+<tr><td>Islam 2025</td><td>Triboelectric hand-sign sensor</td><td>Five-finger sign reading</td></tr>
+<tr><td>Fu 2026</td><td>Touch display</td><td>96 × 54 pixels, 30 frames per second</td></tr></tbody></table>
+<p style="margin-top:18px">The two power figures look almost equal, but they come from different devices tested in different ways. They should not be read as a ranking.</p>
+<h2>What is still missing</h2>
+<p>Each group tests durability in its own way: stretching cycles here, washing there, different speeds and bending angles everywhere. Until wearable textiles share a common test for washing, sweat, rubbing and humidity, the best device on paper may not be the best one in a shirt. For triboelectric fabrics, humidity deserves early attention, because it affects the output directly.</p>
+<h2>References</h2><ol class="refs">
+<li>Qu, X. et al. Spatial liquid-metal programming in single fibers for junction-free electronic textiles. <i>Science Advances</i> 12 (50), eaek3971 (2026). <a href="https://doi.org/10.1126/sciadv.aek3971">doi.org/10.1126/sciadv.aek3971</a></li>
+<li>Xiao, X. et al. Magneto-mechano-electrochemical fiber for deformation-resilient and smart electronic textiles. <i>Science Advances</i> 12 (42), eaef4338 (2026). <a href="https://doi.org/10.1126/sciadv.aef4338">doi.org/10.1126/sciadv.aef4338</a></li>
+<li>Chen, P. et al. Scalable, lightweight, and waterproof unitary fabric triboelectric nanogenerator for bio- and natural mechanical energy harvesting and self-powered sensing. <i>Advanced Functional Materials</i> 36 (35), e74388 (2026). <a href="https://doi.org/10.1002/adfm.74388">doi.org/10.1002/adfm.74388</a> (not read in full)</li>
+<li>Islam, M. R. et al. Covalent organic framework–functionalized polyurethane-based high-performance stretchable and breathable all-nanofibrous triboelectric nanogenerator for wearable sign language interpretation. <i>Advanced Energy Materials</i> 16 (9), e05692 (online 2025). <a href="https://doi.org/10.1002/aenm.202505692">doi.org/10.1002/aenm.202505692</a> (not read in full)</li>
+<li>Fu, H. et al. Touch-sensing digital pixel fibre enables interactive garment GUI. <i>Nature</i> 658, 1167–1175 (2026). <a href="https://doi.org/10.1038/s41586-026-11128-9">doi.org/10.1038/s41586-026-11128-9</a> (not read in full)</li></ol>
+<p class="note">References marked “not read in full” are summarised from the abstract or a news report. Islam et al. is from my own research group. This article was drafted with the help of AI.</p>
+</article><footer style="background:var(--deeper);color:#a9c3cd;padding:18px 16px;text-align:center;font-size:16px">© 2026 Mehedi Hasan Chaion</footer><script>{
+const root=document.documentElement;
+try{const t=localStorage.getItem('mhc-theme');if(t)root.dataset.theme=t}catch{}
+document.getElementById('theme').onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('mhc-theme',t)}catch{}};
+}</script></body></html>

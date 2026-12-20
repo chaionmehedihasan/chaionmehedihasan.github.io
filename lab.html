@@ -27,10 +27,10 @@ header{position:sticky;top:0;z-index:5;background:var(--bg)}
 nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 nav a{flex:none;padding:11px;text-decoration:none;font-size:16px;font-weight:600;color:var(--mut)}nav a:hover,nav a.on{color:var(--hot)}
 #theme{flex:none;width:44px;height:44px;background:none;border:0;color:inherit;cursor:pointer;display:grid;place-items:center}
-@media(max-width:860px){.logo{font-size:17px}.bar{gap:8px}nav{flex:1;margin-left:4px}}
+@media(max-width:860px){header{position:static}.bar{flex-wrap:wrap;height:auto;gap:0 8px;padding-top:6px;padding-bottom:6px}.logo{flex:1}nav{order:3;flex:0 0 100%;flex-wrap:wrap;margin:0 0 0 -8px}nav a{padding:9px 8px}}
 </style>
 <header><div class="bar"><a class="logo" href="index.html#home">M. H. Chaion</a>
-<nav aria-label="Main"><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#research">Research</a><a href="index.html#skills">Skills</a><a class="on" aria-current="page" href="lab.html">Lab</a><a href="index.html#blogs">Blogs</a><a href="index.html#activities">Activities</a><a href="index.html#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#research">Research</a><a href="index.html#skills">Skills</a><a class="on" aria-current="page" href="lab.html">Lab</a><a href="blog.html">Blog</a><a href="index.html#activities">Activities</a><a href="index.html#contact">Contact</a></nav>
 <button id="theme" aria-label="Switch light or dark"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button></div><div class="selvedge"></div></header>
 <style>
 .intro{background:var(--deep);color:#fff}.intro h1{font:700 clamp(36px,5vw,56px)/1.05 var(--serif);letter-spacing:-.025em}.intro p{font-size:20px;line-height:1.45;margin-top:14px;max-width:36em;color:#dbe8ed}
